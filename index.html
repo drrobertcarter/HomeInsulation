@@ -1,0 +1,1988 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<!-- ============================================================= -->
+<!-- SEO  (edit these for your real domain / numbers)              -->
+<!-- ============================================================= -->
+<title>Nealon Insulation | Home Energy Assessment & Insulation in Connecticut</title>
+<meta name="description" content="See where your Connecticut home is leaking heat and money. Take the free 2-minute Home Energy Assessment, get a ballpark insulation cost, and book a free in-home quote with Nealon Insulation." />
+<meta name="keywords" content="insulation Connecticut, attic insulation, spray foam, blown-in cellulose, air sealing, energy assessment, ice dams, Nealon Insulation" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.nealoninsulation.com/" />
+
+<!-- Open Graph / social -->
+<meta property="og:type" content="website" />
+<meta property="og:title" content="See how much you could save on energy bills | Nealon Insulation" />
+<meta property="og:description" content="Free 2-minute Home Energy Assessment for Connecticut homeowners. Find your home's biggest heat-loss zones and get a free quote." />
+<meta property="og:image" content="https://www.nealoninsulation.com/og-image.jpg" />
+<meta property="og:url" content="https://www.nealoninsulation.com/" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<!-- LocalBusiness structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Nealon Insulation",
+  "description": "Residential insulation and air sealing contractor serving Connecticut homeowners.",
+  "url": "https://www.nealoninsulation.com/",
+  "telephone": "+1-203-000-0000",
+  "areaServed": { "@type": "State", "name": "Connecticut" },
+  "address": { "@type": "PostalAddress", "addressRegion": "CT", "addressCountry": "US" },
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Attic Insulation" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Wall Insulation" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Crawl Space Insulation" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Air Sealing" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Spray Foam Insulation" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Insulation Removal" } }
+  ]
+}
+</script>
+
+<!-- Fonts: display=Bricolage Grotesque, body=Hanken Grotesk, data=IBM Plex Mono -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+<style>
+/* ============================================================= */
+/* DESIGN TOKENS                                                  */
+/* ============================================================= */
+:root{
+  /* trust palette — greens / blues */
+  --paper:#FBFBF8;
+  --paper-2:#F1EFE8;
+  --mist:#E6EFE9;        /* cool green tint panel */
+  --mist-2:#DCEAE3;
+  --ink:#0E2A26;         /* deep spruce — text + dark sections */
+  --ink-soft:#37514B;    /* muted body */
+  --ink-faint:#6B807A;
+  --line:#E0DED4;        /* hairline on paper */
+  --line-soft:#EDEBE2;
+  --brand:#16574A;       /* forest teal — primary */
+  --brand-2:#1F7A63;     /* brighter teal — hover/accent */
+  --brand-deep:#0B3A30;
+  --cool:#2C6E8F;        /* slate blue — secondary */
+  --cool-soft:#E4EEF2;
+
+  /* energy / heat / money — warm signal */
+  --warm:#E6A23C;
+  --warm-2:#D07B22;
+  --hot:#C7522A;
+
+  /* calculator-scoped warm theme (matches reference) */
+  --calc-bg:#2A1A10;
+  --calc-panel:#3A2412;
+  --calc-panel-2:#4A2E16;
+  --calc-line:#6A4524;
+  --calc-amber:#F4A623;
+  --calc-amber-2:#E08A12;
+  --calc-text:#F7E8D4;
+  --calc-text-soft:#D8B690;
+  --calc-cream:#FCFBF5;
+
+  --radius:16px;
+  --radius-sm:10px;
+  --radius-lg:24px;
+  --shadow:0 1px 2px rgba(14,42,38,.05), 0 12px 32px -12px rgba(14,42,38,.16);
+  --shadow-lg:0 24px 64px -24px rgba(14,42,38,.30);
+  --maxw:1180px;
+  --font-display:'Bricolage Grotesque', ui-sans-serif, system-ui, sans-serif;
+  --font-body:'Hanken Grotesk', ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono:'IBM Plex Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+}
+
+/* ============================================================= */
+/* BASE                                                          */
+/* ============================================================= */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font-body);
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.55;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+}
+h1,h2,h3,h4{font-family:var(--font-display);font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:0}
+p{margin:0}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+button{font-family:inherit;cursor:pointer}
+ul{margin:0;padding:0;list-style:none}
+
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:12px 18px;z-index:100;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.eyebrow{font-family:var(--font-mono);font-size:.72rem;font-weight:500;letter-spacing:.18em;text-transform:uppercase;color:var(--brand-2)}
+.muted{color:var(--ink-soft)}
+.center{text-align:center}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:.55em;font-weight:600;font-size:1rem;border:none;border-radius:999px;padding:.85em 1.5em;transition:transform .15s ease, box-shadow .2s ease, background .2s ease;text-align:center;line-height:1.1}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px -10px rgba(22,87,74,.7)}
+.btn-primary:hover{background:var(--brand-2)}
+.btn-warm{background:linear-gradient(180deg,var(--warm),var(--warm-2));color:#3a2410;box-shadow:0 10px 24px -10px rgba(208,123,34,.65)}
+.btn-warm:hover{filter:brightness(1.04)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.btn-lg{font-size:1.08rem;padding:1em 1.8em}
+.btn-block{display:flex;width:100%;justify-content:center}
+.arrow{transition:transform .2s ease}
+.btn:hover .arrow{transform:translateX(3px)}
+
+/* ============================================================= */
+/* HEADER                                                        */
+/* ============================================================= */
+header.site{position:sticky;top:0;z-index:50;background:rgba(251,251,248,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line-soft)}
+.nav{display:flex;align-items:center;gap:18px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:800;font-size:1.18rem;color:var(--ink);letter-spacing:-.02em}
+.brand .mark{width:30px;height:30px;flex:none}
+.nav .spacer{flex:1}
+.nav-links{display:flex;gap:4px;align-items:center}
+.nav-links a{font-weight:600;font-size:.95rem;color:var(--ink-soft);padding:.5em .8em;border-radius:8px;transition:color .15s, background .15s}
+.nav-links a:hover{color:var(--brand)}
+.nav-links a.active{color:var(--brand);background:var(--mist)}
+.nav-phone{font-family:var(--font-mono);font-weight:500;font-size:.9rem;color:var(--ink);white-space:nowrap}
+.nav-phone b{color:var(--brand)}
+.menu-btn{display:none;background:none;border:1.5px solid var(--line);border-radius:10px;width:42px;height:42px;align-items:center;justify-content:center}
+
+/* ============================================================= */
+/* VIEW SYSTEM                                                   */
+/* ============================================================= */
+.view{display:none;animation:fade .35s ease}
+.view.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.section{padding:72px 0}
+.section-tight{padding:48px 0}
+.section h2{font-size:clamp(1.7rem,3.4vw,2.5rem);max-width:18ch}
+.section .lead{font-size:1.12rem;color:var(--ink-soft);max-width:56ch;margin-top:14px}
+
+/* ============================================================= */
+/* HERO                                                          */
+/* ============================================================= */
+.hero{background:linear-gradient(180deg,#fff 0%, var(--mist) 100%);border-bottom:1px solid var(--line-soft);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:64px 0 72px}
+.hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.03em}
+.hero h1 .hl{color:var(--brand);position:relative;white-space:nowrap}
+.hero h1 .hl-warm{color:var(--warm-2)}
+.hero-sub{font-size:1.18rem;color:var(--ink-soft);margin-top:20px;max-width:46ch}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.hero-micro{display:flex;gap:20px;flex-wrap:wrap;margin-top:26px;font-size:.9rem;color:var(--ink-soft)}
+.hero-micro span{display:inline-flex;align-items:center;gap:7px}
+.hero-micro svg{flex:none;color:var(--brand-2)}
+
+/* thermal house signature */
+.thermal{position:relative;filter:drop-shadow(0 30px 50px rgba(14,42,38,.18))}
+.thermal svg{width:100%;height:auto;display:block}
+.wisp{transform-origin:center;animation:rise 3.4s ease-in-out infinite}
+.wisp.w2{animation-delay:.7s}
+.wisp.w3{animation-delay:1.4s}
+.wisp.w4{animation-delay:1s}
+.wisp.w5{animation-delay:1.9s}
+@keyframes rise{0%{opacity:0;transform:translateY(8px) scaleY(.8)}30%{opacity:.85}100%{opacity:0;transform:translateY(-26px) scaleY(1.15)}}
+.thermal-tag{position:absolute;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;font-weight:600;box-shadow:var(--shadow);display:flex;align-items:center;gap:.4em;white-space:nowrap}
+.thermal-tag .dot{width:9px;height:9px;border-radius:50%;flex:none}
+.tag-attic{top:8%;right:-2%}
+.tag-walls{top:46%;left:-6%}
+.tag-floor{bottom:9%;right:4%}
+
+/* ============================================================= */
+/* TRUST STRIP                                                   */
+/* ============================================================= */
+.trust{background:var(--ink);color:#fff}
+.trust-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:30px 0}
+.trust-item{text-align:center;padding:6px 8px}
+.trust-item .n{font-family:var(--font-display);font-weight:700;font-size:1.7rem;color:#fff;letter-spacing:-.02em}
+.trust-item .n .ph{color:var(--warm)}
+.trust-item .l{font-size:.82rem;color:#b9cdc6;margin-top:2px}
+.stars{color:var(--warm);letter-spacing:2px;font-size:1.05rem}
+
+/* ============================================================= */
+/* HOW IT WORKS                                                  */
+/* ============================================================= */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:44px}
+.step{position:relative;padding:30px 26px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.step .num{font-family:var(--font-mono);font-size:.85rem;font-weight:600;color:var(--brand-2);letter-spacing:.1em}
+.step h3{font-size:1.22rem;margin:14px 0 8px}
+.step p{color:var(--ink-soft);font-size:.98rem}
+.step .ic{width:46px;height:46px;border-radius:12px;background:var(--mist);display:flex;align-items:center;justify-content:center;color:var(--brand);margin-bottom:6px}
+
+/* ============================================================= */
+/* HEAT-LOSS EXPLAINER                                           */
+/* ============================================================= */
+.lossgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:40px}
+.losscard{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:24px 22px}
+.losscard .pct{font-family:var(--font-mono);font-weight:600;font-size:1.05rem;color:var(--warm-2)}
+.losscard h3{font-size:1.1rem;margin:10px 0 8px}
+.losscard p{font-size:.92rem;color:var(--ink-soft)}
+.losscard .bar{height:7px;border-radius:99px;background:var(--line-soft);overflow:hidden;margin-top:14px}
+.losscard .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--warm),var(--hot))}
+
+/* ============================================================= */
+/* SERVICES                                                      */
+/* ============================================================= */
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:42px}
+.svc-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow);display:flex;flex-direction:column;transition:transform .18s ease, box-shadow .2s ease}
+.svc-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.svc-card .ic{width:50px;height:50px;border-radius:13px;background:var(--mist);color:var(--brand);display:flex;align-items:center;justify-content:center;margin-bottom:16px}
+.svc-card h3{font-size:1.3rem}
+.svc-card p{color:var(--ink-soft);margin-top:10px;font-size:.98rem;flex:1}
+.svc-benefits{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{font-size:.78rem;font-weight:600;color:var(--brand);background:var(--mist);border-radius:99px;padding:.32em .8em}
+.svc-link{margin-top:18px;font-weight:600;color:var(--brand);display:inline-flex;align-items:center;gap:.4em;font-size:.95rem}
+.svc-link:hover{color:var(--brand-2)}
+
+.beforeafter{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.ba{aspect-ratio:4/3;border-radius:10px;background:repeating-linear-gradient(45deg,var(--paper-2),var(--paper-2) 10px,var(--mist) 10px,var(--mist) 20px);border:1px dashed var(--line);display:flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:600;color:var(--ink-faint);text-align:center;padding:8px}
+
+/* ============================================================= */
+/* ESTIMATOR PROMO BAND                                          */
+/* ============================================================= */
+.promo{background:var(--brand-deep);color:#fff;border-radius:var(--radius-lg);padding:48px;display:grid;grid-template-columns:1.3fr 1fr;gap:30px;align-items:center;overflow:hidden;position:relative}
+.promo h2{color:#fff;font-size:clamp(1.6rem,3vw,2.2rem)}
+.promo p{color:#bfd6cf;margin-top:12px;font-size:1.05rem}
+.promo .promo-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+.promo .glow{position:absolute;right:-60px;top:-60px;width:280px;height:280px;background:radial-gradient(circle,rgba(230,162,60,.35),transparent 70%);pointer-events:none}
+
+/* ============================================================= */
+/* TESTIMONIALS                                                  */
+/* ============================================================= */
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:42px}
+.testi{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow)}
+.testi .stars{font-size:1rem}
+.testi blockquote{margin:14px 0 18px;font-size:1.02rem;color:var(--ink);line-height:1.5}
+.testi .who{display:flex;align-items:center;gap:12px}
+.testi .av{width:42px;height:42px;border-radius:50%;background:var(--mist);border:1px dashed var(--line);flex:none;display:flex;align-items:center;justify-content:center;font-size:.65rem;color:var(--ink-faint);text-align:center}
+.testi .who b{display:block;font-size:.95rem}
+.testi .who span{font-size:.82rem;color:var(--ink-faint)}
+
+/* certifications */
+.certs{margin-top:50px;padding:30px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);text-align:center}
+.cert-row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:18px}
+.cert{border:1px dashed var(--line);border-radius:10px;padding:14px 22px;font-weight:600;color:var(--ink-faint);font-size:.9rem;background:#fff}
+
+/* final cta */
+.finalcta{background:linear-gradient(160deg,var(--brand),var(--brand-deep));color:#fff;border-radius:var(--radius-lg);padding:60px 48px;text-align:center}
+.finalcta h2{color:#fff;font-size:clamp(1.8rem,3.5vw,2.6rem);max-width:20ch;margin:0 auto}
+.finalcta p{color:#c3d8d2;margin:16px auto 0;max-width:50ch;font-size:1.08rem}
+.finalcta .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+
+/* ============================================================= */
+/* ASSESSMENT QUIZ                                               */
+/* ============================================================= */
+.quiz-shell{max-width:720px;margin:0 auto;padding:56px 0 80px}
+.progress{margin-bottom:34px}
+.progress-top{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:10px}
+.progress-top .step-label{font-family:var(--font-mono);font-size:.82rem;font-weight:500;color:var(--ink-soft);letter-spacing:.04em}
+.progress-top .pct{font-family:var(--font-mono);font-weight:600;color:var(--brand)}
+.progress-track{height:9px;background:var(--line-soft);border-radius:99px;overflow:hidden}
+.progress-fill{height:100%;width:0;background:linear-gradient(90deg,var(--brand-2),var(--cool));border-radius:99px;transition:width .45s cubic-bezier(.4,0,.2,1)}
+
+.q-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);padding:42px;box-shadow:var(--shadow-lg)}
+.q-card legend, .q-prompt{font-family:var(--font-display);font-weight:700;font-size:1.5rem;letter-spacing:-.02em;line-height:1.15;padding:0;border:0}
+.q-help{color:var(--ink-soft);margin-top:10px;font-size:1rem}
+fieldset{border:0;padding:0;margin:0}
+.options{display:grid;gap:12px;margin-top:26px}
+.opt{position:relative;display:flex;align-items:center;gap:14px;border:1.5px solid var(--line);border-radius:14px;padding:16px 18px;cursor:pointer;transition:border-color .15s, background .15s, box-shadow .15s;background:#fff}
+.opt:hover{border-color:var(--brand-2);background:var(--mist)}
+.opt input{position:absolute;opacity:0;width:1px;height:1px}
+.opt .box{width:24px;height:24px;border-radius:50%;border:2px solid var(--line);flex:none;display:flex;align-items:center;justify-content:center;transition:border-color .15s,background .15s}
+.opt.check .box{border-radius:7px}
+.opt .box svg{opacity:0;transform:scale(.5);transition:.15s;color:#fff}
+.opt .txt{font-weight:600;font-size:1.02rem}
+.opt .txt small{display:block;font-weight:400;color:var(--ink-faint);font-size:.85rem;margin-top:2px}
+.opt:has(input:checked){border-color:var(--brand);background:var(--mist-2);box-shadow:0 0 0 1px var(--brand)}
+.opt:has(input:checked) .box{border-color:var(--brand);background:var(--brand)}
+.opt:has(input:checked) .box svg{opacity:1;transform:scale(1)}
+
+.q-nav{display:flex;justify-content:space-between;align-items:center;margin-top:30px;gap:14px}
+.q-nav .back{background:none;border:none;color:var(--ink-soft);font-weight:600;display:inline-flex;align-items:center;gap:.4em;padding:.6em .4em}
+.q-nav .back:hover{color:var(--ink)}
+.q-nav .back[disabled]{opacity:0;pointer-events:none}
+.q-err{color:var(--hot);font-size:.9rem;font-weight:600;margin-top:14px;min-height:1.2em}
+
+/* ============================================================= */
+/* RESULTS                                                       */
+/* ============================================================= */
+.results-shell{max-width:960px;margin:0 auto;padding:56px 0 80px}
+.results-head{text-align:center;margin-bottom:40px}
+.results-head h1{font-size:clamp(1.9rem,4vw,2.6rem)}
+.results-top{display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);padding:38px;box-shadow:var(--shadow)}
+.gauge-wrap{text-align:center}
+.gauge{position:relative;width:240px;height:240px;margin:0 auto}
+.gauge svg{transform:rotate(-90deg)}
+.gauge-num{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.gauge-num .score{font-family:var(--font-display);font-weight:800;font-size:3.4rem;line-height:1;letter-spacing:-.03em}
+.gauge-num .of{font-family:var(--font-mono);font-size:.8rem;color:var(--ink-faint);margin-top:2px}
+.band-pill{display:inline-flex;align-items:center;gap:.5em;font-weight:700;font-size:.95rem;border-radius:99px;padding:.4em 1em;margin-top:14px}
+.results-summary h2{font-size:1.4rem}
+.results-summary p{color:var(--ink-soft);margin-top:12px;font-size:1.02rem}
+
+.breakdown{margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);padding:36px;box-shadow:var(--shadow)}
+.breakdown h2{font-size:1.4rem;margin-bottom:6px}
+.breakdown .sub{color:var(--ink-soft);font-size:.98rem;margin-bottom:24px}
+.area-row{display:grid;grid-template-columns:160px 1fr 90px;gap:16px;align-items:center;padding:14px 0;border-top:1px solid var(--line-soft)}
+.area-row:first-of-type{border-top:0}
+.area-row .name{font-weight:600}
+.area-row .name small{display:block;font-weight:400;color:var(--ink-faint);font-size:.82rem}
+.area-track{height:12px;background:var(--line-soft);border-radius:99px;overflow:hidden}
+.area-fill{height:100%;width:0;border-radius:99px;transition:width 1s cubic-bezier(.4,0,.2,1)}
+.area-tag{font-family:var(--font-mono);font-weight:600;font-size:.82rem;text-align:right}
+
+/* gated savings */
+.savings-gate{margin-top:34px;position:relative;border-radius:var(--radius-lg);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.savings-inner{display:grid;grid-template-columns:1.1fr 1fr;gap:0}
+.savings-left{background:linear-gradient(160deg,var(--brand-deep),var(--ink));color:#fff;padding:42px}
+.savings-left .eyebrow{color:var(--warm)}
+.savings-left .est{font-family:var(--font-display);font-weight:800;font-size:clamp(2.2rem,5vw,3.2rem);letter-spacing:-.03em;margin:14px 0 6px;line-height:1}
+.savings-left .est .yr{font-size:1.1rem;font-weight:600;color:#bfd6cf}
+.savings-left .note{color:#a9c4bd;font-size:.86rem;margin-top:14px;display:flex;gap:8px}
+.savings-left ul{margin-top:22px;display:grid;gap:10px}
+.savings-left li{display:flex;gap:10px;font-size:.96rem;color:#dceae5}
+.savings-left li svg{flex:none;color:var(--warm);margin-top:3px}
+.savings-right{padding:42px;background:#fff}
+.savings-right h3{font-size:1.3rem}
+.savings-right p.x{color:var(--ink-soft);margin-top:8px;font-size:.95rem}
+.gate-locked .savings-left .est, .gate-locked .savings-left .reco{filter:blur(9px);user-select:none}
+
+.field{margin-top:14px}
+.field label{display:block;font-weight:600;font-size:.88rem;margin-bottom:6px}
+.field input, .field select, .field textarea{width:100%;border:1.5px solid var(--line);border-radius:11px;padding:.8em .9em;font-family:inherit;font-size:1rem;color:var(--ink);background:#fff;transition:border-color .15s, box-shadow .15s}
+.field input:focus, .field select:focus, .field textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(31,122,99,.15)}
+.field.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.field.two > div{min-width:0}
+.form-note{font-size:.82rem;color:var(--ink-faint);margin-top:14px;display:flex;gap:8px;align-items:flex-start}
+.form-err{color:var(--hot);font-weight:600;font-size:.88rem;margin-top:10px;min-height:1.1em}
+
+.reco-list{margin-top:6px;display:grid;gap:12px}
+.reco{display:flex;gap:14px;align-items:flex-start;padding:16px;border:1px solid var(--line);border-radius:13px;background:var(--paper)}
+.reco .rank{font-family:var(--font-mono);font-weight:600;width:30px;height:30px;border-radius:8px;flex:none;display:flex;align-items:center;justify-content:center;background:var(--brand);color:#fff;font-size:.85rem}
+.reco h4{font-size:1.02rem;margin:0}
+.reco p{font-size:.9rem;color:var(--ink-soft);margin-top:3px}
+.reco a{color:var(--brand);font-weight:600;font-size:.88rem}
+
+.disclaimer{margin-top:30px;background:var(--cool-soft);border:1px solid #cfe0e6;border-radius:13px;padding:18px 20px;font-size:.86rem;color:#2b5366;display:flex;gap:12px}
+.disclaimer svg{flex:none;color:var(--cool);margin-top:1px}
+
+/* ============================================================= */
+/* COST CALCULATOR (warm theme — matches reference)              */
+/* ============================================================= */
+.calc-shell{padding:48px 0 80px}
+.calc-head{margin-bottom:22px}
+.calc-head h1{font-size:clamp(1.8rem,4vw,2.4rem)}
+.calc-head p{color:var(--ink-soft);margin-top:8px;font-size:1.05rem}
+
+.quick-chips{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 26px}
+.quick-chips .qlabel{font-size:.85rem;font-weight:600;color:var(--ink-faint);align-self:center;margin-right:4px}
+.qchip{border:1.5px solid var(--line);background:#fff;border-radius:99px;padding:.5em 1em;font-weight:600;font-size:.9rem;color:var(--ink);transition:.15s}
+.qchip:hover{border-color:var(--warm-2);color:var(--warm-2);background:#fff7ec}
+
+.calc{background:var(--calc-bg);border-radius:var(--radius-lg);padding:14px;display:grid;grid-template-columns:1fr 1fr;gap:14px;box-shadow:var(--shadow-lg)}
+/* left input panel */
+.calc-input{background:var(--calc-panel);border-radius:18px;padding:30px;color:var(--calc-text)}
+.calc-input .ci-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:22px}
+.calc-input .ci-title{display:flex;align-items:center;gap:10px;font-family:var(--font-display);font-weight:700;font-size:1.15rem;color:#fff}
+.calc-input .ci-title svg{color:var(--calc-amber)}
+.unit-toggle{display:inline-flex;background:var(--calc-panel-2);border-radius:99px;padding:4px}
+.unit-toggle button{border:none;background:none;color:var(--calc-text-soft);font-weight:600;font-size:.85rem;padding:.4em .9em;border-radius:99px;transition:.15s}
+.unit-toggle button.on{background:var(--calc-amber);color:#3a2410}
+
+.calc-grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cfield{margin-bottom:16px}
+.cfield label{display:block;font-weight:600;font-size:.82rem;color:var(--calc-text);margin-bottom:7px}
+.cinput{position:relative}
+.cinput input, .cinput select{width:100%;background:var(--calc-bg);border:1.5px solid var(--calc-line);border-radius:11px;padding:.85em 1em;color:#fff;font-family:inherit;font-size:1.05rem;font-weight:600;appearance:none}
+.cinput select{cursor:pointer;padding-right:2.4em}
+.cinput input:focus, .cinput select:focus{outline:none;border-color:var(--calc-amber);box-shadow:0 0 0 3px rgba(244,166,35,.18)}
+.cinput .stepper{position:absolute;right:8px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:1px}
+.cinput .stepper button{background:none;border:none;color:var(--calc-text-soft);width:24px;height:16px;display:flex;align-items:center;justify-content:center;padding:0}
+.cinput .stepper button:hover{color:var(--calc-amber)}
+.cinput .chev{position:absolute;right:14px;top:50%;transform:translateY(-50%);color:var(--calc-text-soft);pointer-events:none}
+
+.adv-toggle{width:100%;background:var(--calc-panel-2);border:1px solid var(--calc-line);border-radius:12px;padding:.85em 1.1em;color:var(--calc-text);font-weight:600;display:flex;align-items:center;justify-content:space-between;margin-top:4px}
+.adv-toggle:hover{border-color:var(--calc-amber)}
+.adv-toggle .l{display:flex;align-items:center;gap:10px}
+.adv-body{border:1px solid var(--calc-line);border-top:none;border-radius:0 0 12px 12px;padding:22px;margin-top:-6px;margin-bottom:6px;display:none}
+.adv-body.open{display:block}
+.slider-label{font-weight:600;font-size:.9rem;color:var(--calc-text);margin:18px 0 12px}
+input[type=range]{width:100%;-webkit-appearance:none;appearance:none;height:5px;border-radius:99px;background:var(--calc-line);outline:none}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:var(--calc-amber);cursor:pointer;border:3px solid var(--calc-panel)}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--calc-amber);cursor:pointer;border:3px solid var(--calc-panel)}
+.slider-hint{font-size:.82rem;color:var(--calc-amber);margin-top:8px}
+.adv-checks{display:flex;flex-wrap:wrap;gap:18px;margin-top:18px}
+.ccheck{display:flex;align-items:center;gap:9px;font-size:.92rem;color:var(--calc-text);cursor:pointer;font-weight:500}
+.ccheck input{width:18px;height:18px;accent-color:var(--calc-amber)}
+
+.calc-go{margin-top:6px;width:100%;background:linear-gradient(180deg,var(--calc-amber),var(--calc-amber-2));color:#3a2410;font-weight:700;font-size:1.05rem;border:none;border-radius:13px;padding:1.05em;display:flex;align-items:center;justify-content:center;gap:.5em}
+.calc-go:hover{filter:brightness(1.05)}
+
+/* right result panel */
+.calc-result{background:var(--calc-cream);border-radius:18px;padding:34px;color:#2a1a10}
+.cr-label{font-size:.95rem;color:#8a6a48;font-weight:500}
+.cr-total{font-family:var(--font-display);font-weight:800;font-size:clamp(2.8rem,6vw,4rem);color:var(--calc-amber-2);letter-spacing:-.03em;line-height:1;margin:6px 0 6px}
+.cr-spec{font-size:1.15rem;color:var(--calc-amber-2);font-weight:600}
+.cr-range{font-family:var(--font-mono);font-size:.86rem;color:#9a7a55;margin-top:8px}
+.cr-split{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:24px}
+.cr-cell{background:#fff;border:1px solid #efe6d6;border-radius:14px;padding:20px}
+.cr-cell .ic{color:var(--calc-amber-2);margin-bottom:10px}
+.cr-cell .v{font-family:var(--font-display);font-weight:800;font-size:1.6rem;letter-spacing:-.02em}
+.cr-cell .k{font-size:.85rem;color:#8a6a48;margin-top:2px}
+.cr-roi{background:#fdf6e7;border:1px solid #f2e3c0;border-radius:14px;padding:22px;margin-top:14px}
+.cr-roi .rh{display:flex;align-items:center;gap:8px;font-weight:700;color:#2a1a10;margin-bottom:14px}
+.cr-roi .rh svg{color:var(--calc-amber-2)}
+.cr-roi .rg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.cr-roi .v{font-family:var(--font-display);font-weight:800;font-size:1.5rem;color:var(--calc-amber-2);letter-spacing:-.02em}
+.cr-roi .k{font-size:.82rem;color:#8a6a48}
+.cr-cta{width:100%;margin-top:18px;background:var(--brand);color:#fff;border:none;border-radius:13px;padding:1em;font-weight:700;font-size:1.02rem;display:flex;align-items:center;justify-content:center;gap:.5em}
+.cr-cta:hover{background:var(--brand-2)}
+.cr-life{font-size:.92rem;color:#7a5d3f;margin-top:14px;display:flex;align-items:center;gap:7px}
+.cr-life svg{color:var(--calc-amber-2)}
+.cr-disc{font-size:.8rem;color:#a08a6a;margin-top:14px;display:flex;align-items:center;gap:7px}
+
+/* answer card for quick questions */
+.answer-card{display:none;background:#fff7ec;border:1px solid #f2dcb5;border-radius:14px;padding:22px 24px;margin-bottom:22px}
+.answer-card.show{display:block}
+.answer-card h3{font-size:1.15rem;color:var(--warm-2)}
+.answer-card p{color:var(--ink-soft);margin-top:8px;font-size:.96rem}
+.answer-card .price{font-family:var(--font-mono);font-weight:600;color:var(--ink)}
+
+/* embed modal */
+.modal-bg{display:none;position:fixed;inset:0;background:rgba(14,42,38,.55);z-index:80;align-items:center;justify-content:center;padding:22px}
+.modal-bg.open{display:flex}
+.modal{background:#fff;border-radius:18px;max-width:560px;width:100%;padding:32px;box-shadow:var(--shadow-lg)}
+.modal h3{font-size:1.35rem}
+.modal p{color:var(--ink-soft);margin-top:8px;font-size:.95rem}
+.modal pre{background:var(--ink);color:#cfe; padding:16px;border-radius:11px;overflow:auto;font-family:var(--font-mono);font-size:.82rem;margin-top:16px;white-space:pre-wrap;word-break:break-all}
+.modal .mrow{display:flex;gap:12px;margin-top:18px;justify-content:flex-end}
+
+/* ============================================================= */
+/* CONTACT                                                       */
+/* ============================================================= */
+.contact-shell{padding:56px 0 80px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.contact-info h1{font-size:clamp(1.9rem,4vw,2.6rem)}
+.contact-info .lead{font-size:1.1rem;color:var(--ink-soft);margin-top:16px}
+.contact-list{margin-top:30px;display:grid;gap:18px}
+.cinfo{display:flex;gap:14px;align-items:flex-start}
+.cinfo .ic{width:44px;height:44px;border-radius:11px;background:var(--mist);color:var(--brand);display:flex;align-items:center;justify-content:center;flex:none}
+.cinfo b{display:block}
+.cinfo span{color:var(--ink-soft);font-size:.95rem}
+.contact-form{background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);padding:38px;box-shadow:var(--shadow)}
+.contact-form h2{font-size:1.4rem;margin-bottom:6px}
+.thanks{display:none;text-align:center;padding:30px 10px}
+.thanks.show{display:block;animation:fade .4s}
+.thanks .check{width:72px;height:72px;border-radius:50%;background:var(--mist);color:var(--brand);display:flex;align-items:center;justify-content:center;margin:0 auto 20px}
+.thanks h2{font-size:1.6rem}
+.thanks p{color:var(--ink-soft);margin-top:12px;max-width:38ch;margin-left:auto;margin-right:auto}
+
+/* ============================================================= */
+/* FOOTER                                                        */
+/* ============================================================= */
+footer.site{background:var(--ink);color:#cfe0db;padding:54px 0 30px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px}
+.foot-grid .brand{color:#fff;margin-bottom:12px}
+.foot-about{font-size:.92rem;color:#a9c4bd;max-width:30ch}
+.foot-col h4{font-size:.78rem;text-transform:uppercase;letter-spacing:.12em;color:#86a59d;font-family:var(--font-mono);font-weight:500;margin-bottom:14px}
+.foot-col a, .foot-col button.linkish{display:block;color:#cfe0db;font-size:.94rem;margin-bottom:9px;background:none;border:none;padding:0;text-align:left;font-family:inherit;cursor:pointer}
+.foot-col a:hover, .foot-col button.linkish:hover{color:#fff}
+.foot-bottom{border-top:1px solid #1f433c;margin-top:40px;padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:.84rem;color:#86a59d}
+.foot-disc{max-width:62ch;font-size:.82rem;color:#7e9a92;margin-top:16px;line-height:1.5}
+
+/* ============================================================= */
+/* RESPONSIVE                                                    */
+/* ============================================================= */
+@media (max-width:920px){
+  .nav-links, .nav-phone{display:none}
+  .nav-links.open{display:flex;position:absolute;top:68px;left:0;right:0;flex-direction:column;background:#fff;border-bottom:1px solid var(--line);padding:14px 22px;gap:2px;box-shadow:var(--shadow)}
+  .nav-links.open a{padding:.7em .5em}
+  .menu-btn{display:flex}
+  .hero-grid{grid-template-columns:1fr;gap:36px;padding:44px 0 56px}
+  .thermal{max-width:440px;margin:0 auto}
+  .steps,.lossgrid,.testi-grid{grid-template-columns:1fr}
+  .svc-grid{grid-template-columns:1fr}
+  .trust-row{grid-template-columns:1fr 1fr;gap:24px}
+  .promo,.savings-inner,.results-top,.cr-split,.contact-grid,.calc{grid-template-columns:1fr}
+  .results-top{text-align:center}
+  .gauge{width:200px;height:200px}
+  .calc-grid2{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .promo{padding:34px}
+  .finalcta{padding:42px 26px}
+  .q-card{padding:28px}
+  .savings-left, .savings-right{padding:30px}
+  .area-row{grid-template-columns:120px 1fr 70px;gap:10px}
+}
+@media (max-width:520px){
+  .trust-row{grid-template-columns:1fr 1fr}
+  .calc-grid2{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .q-card legend, .q-prompt{font-size:1.3rem}
+  .section{padding:54px 0}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation-duration:.001ms !important;transition-duration:.001ms !important;scroll-behavior:auto !important}
+  .wisp{display:none}
+}
+</style>
+</head>
+<body>
+<a href="#main" class="skip">Skip to content</a>
+
+<!-- ============================================================= -->
+<!-- HEADER                                                        -->
+<!-- ============================================================= -->
+<header class="site">
+  <div class="wrap nav">
+    <!-- LOGO PLACEHOLDER — swap this <a> for your <img src="logo.svg"> -->
+    <a href="#home" class="brand" data-link="home" aria-label="Nealon Insulation home">
+      <svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+        <rect width="32" height="32" rx="8" fill="#16574A"/>
+        <path d="M16 6l8 6v3l-8-6-8 6v-3l8-6z" fill="#E6A23C"/>
+        <path d="M16 13l8 6v6l-8-6-8 6v-6l8-6z" fill="#fff" opacity=".9"/>
+      </svg>
+      Nealon Insulation
+    </a>
+    <div class="spacer"></div>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#home" data-link="home" class="active">Home</a>
+      <a href="#assessment" data-link="assessment">Free Assessment</a>
+      <a href="#calculator" data-link="calculator">Cost Calculator</a>
+      <a href="#services" data-link="services">Services</a>
+      <a href="#contact" data-link="contact">Contact</a>
+    </nav>
+    <span class="nav-phone">Call <b>(203) 000-0000</b></span>
+    <button class="btn btn-primary" data-link="contact" style="padding:.6em 1.1em">Free quote</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================================================= -->
+<!-- VIEW: HOME                                                    -->
+<!-- ============================================================= -->
+<section class="view active" data-view="home">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Connecticut home insulation &amp; air sealing</p>
+        <h1 style="margin-top:14px">See where your home is <span class="hl-warm">leaking money</span> — and how much you could <span class="hl">save</span>.</h1>
+        <p class="hero-sub">Drafty rooms, cold floors, sky-high heating bills? Take our free 2-minute Home Energy Assessment. We'll show you your home's biggest heat-loss zones and a rough estimate of what better insulation could save you each year.</p>
+        <div class="hero-cta">
+          <button class="btn btn-warm btn-lg" data-link="assessment">Start the free assessment <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <button class="btn btn-ghost btn-lg" data-link="calculator">Get a cost ballpark</button>
+        </div>
+        <div class="hero-micro">
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> 2 minutes, no obligation</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Honest estimates, no pressure</span>
+          <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M20 6L9 17l-5-5"/></svg> Free in-home quote</span>
+        </div>
+      </div>
+
+      <!-- SIGNATURE: thermal heat-loss house -->
+      <div class="thermal">
+        <span class="thermal-tag tag-attic"><span class="dot" style="background:var(--hot)"></span> Attic — biggest loss</span>
+        <span class="thermal-tag tag-walls"><span class="dot" style="background:var(--warm)"></span> Walls</span>
+        <span class="thermal-tag tag-floor"><span class="dot" style="background:var(--cool)"></span> Floor &amp; crawlspace</span>
+        <svg viewBox="0 0 460 400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-section of a house showing heat escaping from the attic, walls, and floor">
+          <defs>
+            <linearGradient id="thermalG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#C7522A"/>
+              <stop offset="35%" stop-color="#E6A23C"/>
+              <stop offset="70%" stop-color="#5E9C86"/>
+              <stop offset="100%" stop-color="#2C6E8F"/>
+            </linearGradient>
+            <radialGradient id="atticGlow" cx="50%" cy="40%" r="60%">
+              <stop offset="0" stop-color="#C7522A" stop-opacity=".55"/>
+              <stop offset="100%" stop-color="#C7522A" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="wallGlow" cx="50%" cy="50%" r="60%">
+              <stop offset="0" stop-color="#E6A23C" stop-opacity=".45"/>
+              <stop offset="100%" stop-color="#E6A23C" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="skyG" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#F4F8F5"/>
+              <stop offset="100%" stop-color="#E6EFE9"/>
+            </linearGradient>
+          </defs>
+
+          <rect x="0" y="0" width="460" height="400" fill="url(#skyG)" rx="20"/>
+
+          <!-- glows -->
+          <ellipse cx="230" cy="120" rx="180" ry="80" fill="url(#atticGlow)"/>
+          <ellipse cx="120" cy="250" rx="80" ry="90" fill="url(#wallGlow)"/>
+          <ellipse cx="340" cy="250" rx="80" ry="90" fill="url(#wallGlow)"/>
+
+          <!-- ground -->
+          <rect x="40" y="330" width="380" height="40" fill="#D9E3DD" rx="6"/>
+
+          <!-- house body -->
+          <rect x="110" y="180" width="240" height="150" fill="#fff" stroke="#0E2A26" stroke-width="3"/>
+          <!-- thermal wash over envelope -->
+          <rect x="110" y="180" width="240" height="150" fill="url(#thermalG)" opacity=".16"/>
+          <!-- roof -->
+          <path d="M92 184 L230 86 L368 184 Z" fill="#fff" stroke="#0E2A26" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M92 184 L230 86 L368 184 Z" fill="url(#thermalG)" opacity=".30"/>
+          <!-- attic insulation line (thin = problem) -->
+          <path d="M120 178 q110 -16 220 0" fill="none" stroke="#E6A23C" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+          <!-- chimney -->
+          <rect x="300" y="120" width="22" height="44" fill="#fff" stroke="#0E2A26" stroke-width="3"/>
+          <!-- door -->
+          <rect x="208" y="252" width="44" height="78" fill="#E6EFE9" stroke="#0E2A26" stroke-width="3"/>
+          <circle cx="244" cy="292" r="3" fill="#0E2A26"/>
+          <!-- windows -->
+          <rect x="140" y="214" width="44" height="40" fill="#cfe0e6" stroke="#0E2A26" stroke-width="3"/>
+          <rect x="276" y="214" width="44" height="40" fill="#cfe0e6" stroke="#0E2A26" stroke-width="3"/>
+          <!-- crawl space band -->
+          <rect x="110" y="320" width="240" height="14" fill="#2C6E8F" opacity=".25"/>
+
+          <!-- heat wisps: attic -->
+          <g stroke="#C7522A" stroke-width="4" stroke-linecap="round" fill="none" opacity=".85">
+            <path class="wisp" d="M196 96 q-7 -10 0 -20"/>
+            <path class="wisp w2" d="M230 90 q7 -10 0 -20"/>
+            <path class="wisp w3" d="M264 96 q-7 -10 0 -20"/>
+          </g>
+          <!-- heat wisps: walls -->
+          <g stroke="#E6A23C" stroke-width="4" stroke-linecap="round" fill="none" opacity=".8">
+            <path class="wisp w4" d="M100 250 q-12 -7 -22 0"/>
+            <path class="wisp w5" d="M360 250 q12 -7 22 0"/>
+          </g>
+
+          <!-- thermal legend -->
+          <g transform="translate(388,150)">
+            <rect x="0" y="0" width="14" height="120" rx="7" fill="url(#thermalG)"/>
+            <text x="20" y="10" font-family="IBM Plex Mono, monospace" font-size="10" fill="#C7522A">Hot</text>
+            <text x="20" y="118" font-family="IBM Plex Mono, monospace" font-size="10" fill="#2C6E8F">Cool</text>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- TRUST STRIP -->
+  <div class="trust">
+    <div class="wrap trust-row">
+      <div class="trust-item">
+        <div class="n"><span class="ph">[XX]</span></div>
+        <div class="l">Years insulating CT homes</div>
+      </div>
+      <div class="trust-item">
+        <div class="n"><span class="ph">[X,XXX]</span></div>
+        <div class="l">Homes made more comfortable</div>
+      </div>
+      <div class="trust-item">
+        <div class="n stars">★★★★★</div>
+        <div class="l">[4.9] avg — add your review count</div>
+      </div>
+      <div class="trust-item">
+        <div class="n"><span class="ph">[XX]-yr</span></div>
+        <div class="l">Workmanship warranty</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <div class="section">
+    <div class="wrap">
+      <p class="eyebrow">How it works</p>
+      <h2 style="margin-top:12px">From "why is this room so cold?" to a warmer home in three steps.</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
+          <div class="num">01</div>
+          <h3>Take the assessment</h3>
+          <p>Answer a few quick questions about your home. No measuring, no jargon — just two minutes.</p>
+        </div>
+        <div class="step">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg></div>
+          <div class="num">02</div>
+          <h3>See your results</h3>
+          <p>Get an energy-efficiency score, your likely problem areas, and a rough range of what you could save.</p>
+        </div>
+        <div class="step">
+          <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg></div>
+          <div class="num">03</div>
+          <h3>Book a free in-home quote</h3>
+          <p>Like what you see? We'll come measure, confirm the details, and give you a real, no-pressure price.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEAT-LOSS EXPLAINER -->
+  <div class="section" style="background:var(--mist);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)">
+    <div class="wrap">
+      <p class="eyebrow">Where the heat goes</p>
+      <h2 style="margin-top:12px">In a typical Connecticut home, heat escapes from four main places.</h2>
+      <p class="lead">Connecticut winters are long, and older homes leak warm air through gaps you can't see. Sealing and insulating these areas is usually the highest-return upgrade you can make.</p>
+      <div class="lossgrid">
+        <div class="losscard">
+          <div class="pct">Up to ~25%</div>
+          <h3>The attic</h3>
+          <p>Heat rises and pours out through under-insulated attic floors. Usually the #1 fix.</p>
+          <div class="bar"><i style="width:90%"></i></div>
+        </div>
+        <div class="losscard">
+          <div class="pct">Air leaks</div>
+          <h3>Gaps &amp; cracks</h3>
+          <p>Around outlets, top plates, ducts and recessed lights — small holes add up fast.</p>
+          <div class="bar"><i style="width:78%"></i></div>
+        </div>
+        <div class="losscard">
+          <div class="pct">~15–20%</div>
+          <h3>Exterior walls</h3>
+          <p>Empty or thin wall cavities let cold ride right through. Drill-and-fill closes them.</p>
+          <div class="bar"><i style="width:65%"></i></div>
+        </div>
+        <div class="losscard">
+          <div class="pct">Cold floors</div>
+          <h3>Crawlspace &amp; rim</h3>
+          <p>Vented crawlspaces chill your floors and pull damp air upward into the house.</p>
+          <div class="bar"><i style="width:55%"></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES PREVIEW -->
+  <div class="section">
+    <div class="wrap">
+      <p class="eyebrow">What we do</p>
+      <h2 style="margin-top:12px">Insulation that pays you back in comfort and lower bills.</h2>
+      <div class="svc-grid">
+        <div class="svc-card">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+          <h3>Attic insulation</h3>
+          <p>Top up or replace attic insulation with blown-in cellulose or fiberglass to keep heat where it belongs.</p>
+          <div class="svc-benefits"><span class="chip">Lower bills</span><span class="chip">Fewer ice dams</span><span class="chip">Even temps</span></div>
+          <a class="svc-link" href="https://www.nealoninsulation.com/attic-insulation" target="_blank" rel="noopener">Attic insulation <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="svc-card">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+          <h3>Wall insulation</h3>
+          <p>Drill-and-fill dense-pack insulation for empty or thin walls — no need to tear out drywall.</p>
+          <div class="svc-benefits"><span class="chip">Warmer walls</span><span class="chip">Quieter rooms</span><span class="chip">No demo</span></div>
+          <a class="svc-link" href="https://www.nealoninsulation.com/cellulose-insulation" target="_blank" rel="noopener">Wall &amp; cellulose <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="svc-card">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20M4 20V8l8-5 8 5v12"/></svg></div>
+          <h3>Crawl space insulation</h3>
+          <p>Seal and insulate damp, vented crawl spaces to warm your floors and improve air quality.</p>
+          <div class="svc-benefits"><span class="chip">Warm floors</span><span class="chip">Less moisture</span><span class="chip">Healthier air</span></div>
+          <a class="svc-link" href="https://www.nealoninsulation.com/crawl-space-insulation" target="_blank" rel="noopener">Crawl space <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <div class="svc-card">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20" opacity=".4"/><path d="M5 5l14 14M19 5L5 19"/></svg></div>
+          <h3>Air sealing</h3>
+          <p>The cheapest, highest-return step: sealing the hidden gaps that let your heated air leak out.</p>
+          <div class="svc-benefits"><span class="chip">Stops drafts</span><span class="chip">Best ROI</span><span class="chip">Pairs with insulation</span></div>
+          <a class="svc-link" href="https://www.nealoninsulation.com/spray-foam-insulation" target="_blank" rel="noopener">Air sealing &amp; foam <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <div class="center" style="margin-top:34px">
+        <button class="btn btn-ghost btn-lg" data-link="services">See all services &amp; how pricing works</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ESTIMATOR PROMO -->
+  <div class="section">
+    <div class="wrap">
+      <div class="promo">
+        <div class="glow"></div>
+        <div>
+          <p class="eyebrow" style="color:var(--warm)">Just want a number?</p>
+          <h2 style="margin-top:10px">Get a rough insulation cost in about 30 seconds.</h2>
+          <p>Pick your area, material and target R-value and our Cost Calculator gives you a ballpark — materials, labor and potential savings. It's a planning estimate, not a quote, but it's a great place to start.</p>
+          <div class="promo-cta">
+            <button class="btn btn-warm btn-lg" data-link="calculator">Open the Cost Calculator <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </div>
+        </div>
+        <div style="display:grid;gap:10px">
+          <button class="qchip" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.25);text-align:left" data-quick="ice_dams">❄️ I have ice dams — what's the fix cost?</button>
+          <button class="qchip" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.25);text-align:left" data-quick="blown_attic">🏠 What does blown-in attic insulation cost?</button>
+          <button class="qchip" style="background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.25);text-align:left" data-quick="removal">🧹 What does it cost to remove insulation?</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <div class="section" style="background:var(--paper-2);border-top:1px solid var(--line-soft)">
+    <div class="wrap">
+      <p class="eyebrow">From the neighborhood</p>
+      <h2 style="margin-top:12px">Connecticut homeowners, warmer than they've been in years.</h2>
+      <p class="lead">Replace these with your real Google / Houzz reviews. Keep the homeowner's town for local trust.</p>
+      <div class="testi-grid">
+        <div class="testi">
+          <div class="stars">★★★★★</div>
+          <blockquote>"[Add a real review here.] Our upstairs used to be freezing every winter — now it actually matches the rest of the house. The crew was clean, quick, and honest."</blockquote>
+          <div class="who"><div class="av">PHOTO</div><div><b>[Homeowner name]</b><span>[Town], CT</span></div></div>
+        </div>
+        <div class="testi">
+          <div class="stars">★★★★★</div>
+          <blockquote>"[Add a real review here.] They sealed the attic and added insulation. The difference in our heating bill showed up the very first month."</blockquote>
+          <div class="who"><div class="av">PHOTO</div><div><b>[Homeowner name]</b><span>[Town], CT</span></div></div>
+        </div>
+        <div class="testi">
+          <div class="stars">★★★★★</div>
+          <blockquote>"[Add a real review here.] No pressure, no upsell. They explained exactly what we needed and what we didn't. Would recommend to anyone."</blockquote>
+          <div class="who"><div class="av">PHOTO</div><div><b>[Homeowner name]</b><span>[Town], CT</span></div></div>
+        </div>
+      </div>
+
+      <!-- CERTIFICATIONS -->
+      <div class="certs">
+        <p class="eyebrow">Trusted &amp; certified</p>
+        <p class="muted" style="margin-top:8px;font-size:.92rem">Add your real credentials, manufacturer partners, and rebate programs below.</p>
+        <div class="cert-row">
+          <div class="cert">[BPI Certified]</div>
+          <div class="cert">[ENERGY STAR® Partner]</div>
+          <div class="cert">[Energize CT contractor]</div>
+          <div class="cert">[Licensed &amp; insured]</div>
+          <div class="cert">[Manufacturer logo]</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FINAL CTA -->
+  <div class="section">
+    <div class="wrap">
+      <div class="finalcta">
+        <h2>Stop heating the outdoors.</h2>
+        <p>Find out where your home is losing energy — then get a free, honest quote to fix it.</p>
+        <div class="row">
+          <button class="btn btn-warm btn-lg" data-link="assessment">Take the free assessment</button>
+          <button class="btn btn-ghost btn-lg" style="border-color:rgba(255,255,255,.4);color:#fff" data-link="contact">Request a quote</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================= -->
+<!-- VIEW: ASSESSMENT                                              -->
+<!-- ============================================================= -->
+<section class="view" data-view="assessment">
+  <div class="wrap quiz-shell">
+    <div class="progress">
+      <div class="progress-top">
+        <span class="step-label" id="stepLabel">Question 1 of 9</span>
+        <span class="pct" id="stepPct">0%</span>
+      </div>
+      <div class="progress-track"><div class="progress-fill" id="progressFill" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div></div>
+    </div>
+
+    <form id="quizForm" novalidate>
+      <div class="q-card" id="qCard" aria-live="polite">
+        <!-- questions injected by JS -->
+      </div>
+      <div class="q-err" id="qErr" role="alert"></div>
+      <div class="q-nav">
+        <button type="button" class="back" id="qBack" disabled><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> Back</button>
+        <button type="button" class="btn btn-primary btn-lg" id="qNext">Continue <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ============================================================= -->
+<!-- VIEW: RESULTS                                                 -->
+<!-- ============================================================= -->
+<section class="view" data-view="results">
+  <div class="wrap results-shell">
+    <div class="results-head">
+      <p class="eyebrow">Your home energy assessment</p>
+      <h1 style="margin-top:10px">Here's how your home is doing.</h1>
+    </div>
+
+    <!-- score + summary -->
+    <div class="results-top">
+      <div class="gauge-wrap">
+        <div class="gauge">
+          <svg width="240" height="240" viewBox="0 0 240 240" aria-hidden="true">
+            <circle cx="120" cy="120" r="100" fill="none" stroke="#EDEBE2" stroke-width="22"/>
+            <circle id="gaugeArc" cx="120" cy="120" r="100" fill="none" stroke="#1F7A63" stroke-width="22" stroke-linecap="round" stroke-dasharray="628" stroke-dashoffset="628"/>
+          </svg>
+          <div class="gauge-num">
+            <span class="score" id="scoreNum">0</span>
+            <span class="of">out of 100</span>
+          </div>
+        </div>
+        <div class="band-pill" id="bandPill"></div>
+      </div>
+      <div class="results-summary">
+        <h2 id="summaryTitle"></h2>
+        <p id="summaryText"></p>
+      </div>
+    </div>
+
+    <!-- breakdown -->
+    <div class="breakdown">
+      <h2>Your likely problem areas</h2>
+      <p class="sub">Based on your answers, here's where your home is probably losing the most energy. Longer bars mean a bigger opportunity to improve.</p>
+      <div id="areaList"></div>
+    </div>
+
+    <!-- gated savings -->
+    <div class="savings-gate gate-locked" id="savingsGate">
+      <div class="savings-inner">
+        <div class="savings-left">
+          <p class="eyebrow">Estimated potential savings</p>
+          <div class="est"><span id="saveLow">$—</span> – <span id="saveHigh">$—</span> <span class="yr">/ year</span></div>
+          <p class="note"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg> A rough estimate based on your answers and typical results — not a guarantee or an offer.</p>
+          <div class="reco">
+            <p class="eyebrow" style="margin-top:6px;color:var(--warm)">Recommended for your home</p>
+            <ul id="recoTeaser" style="margin-top:14px"></ul>
+          </div>
+        </div>
+        <div class="savings-right" id="savingsRight">
+          <h3>See your full savings estimate &amp; plan</h3>
+          <p class="x">Tell us where to send your personalized report. We'll include your estimated savings range and a prioritized fix list — and reach out only when you're ready.</p>
+          <form id="leadForm" novalidate>
+            <div class="field"><label for="lf-name">Full name</label><input id="lf-name" name="name" autocomplete="name" placeholder="Jane Homeowner"/></div>
+            <div class="field"><label for="lf-email">Email</label><input id="lf-email" name="email" type="email" autocomplete="email" placeholder="jane@email.com"/></div>
+            <div class="field two">
+              <div><label for="lf-phone">Phone</label><input id="lf-phone" name="phone" type="tel" autocomplete="tel" placeholder="(203) 555-0123"/></div>
+              <div><label for="lf-zip">ZIP code</label><input id="lf-zip" name="zip" inputmode="numeric" autocomplete="postal-code" placeholder="06010"/></div>
+            </div>
+            <div class="form-err" id="leadErr"></div>
+            <button class="btn btn-warm btn-block btn-lg" type="submit" style="margin-top:18px">Unlock my full results</button>
+            <p class="form-note"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> Your info goes straight to Nealon Insulation. No spam, ever. We never sell your data.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- post-unlock CTA (hidden until form submit) -->
+    <div id="postUnlock" style="display:none;margin-top:34px">
+      <div class="finalcta">
+        <h2>Want a real number for your home?</h2>
+        <p>Your estimate is a starting point. Book a free in-home assessment and we'll measure, confirm, and give you an exact, no-pressure price.</p>
+        <div class="row">
+          <button class="btn btn-warm btn-lg" data-link="contact">Book my free in-home quote</button>
+          <button class="btn btn-ghost btn-lg" style="border-color:rgba(255,255,255,.4);color:#fff" data-link="calculator">Try the cost calculator</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="disclaimer">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+      <span><b>About these numbers:</b> This assessment gives rough estimates based on the answers you provided, typical Connecticut homes, and published industry ranges. It is not an inspection, an energy audit, a guarantee of savings, or a price quote. Actual results depend on your home's specific conditions. A free in-home assessment gives you accurate figures.</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================= -->
+<!-- VIEW: COST CALCULATOR                                         -->
+<!-- ============================================================= -->
+<section class="view" data-view="calculator">
+  <div class="wrap calc-shell">
+    <div class="calc-head" style="display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap">
+      <div>
+        <h1>Insulation Cost Calculator</h1>
+        <p>Estimate insulation cost by location, material, labor, and target R-value.</p>
+      </div>
+      <button class="btn btn-ghost" id="embedBtn"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg> Embed</button>
+    </div>
+
+    <!-- quick questions -->
+    <div class="quick-chips">
+      <span class="qlabel">Quick questions:</span>
+      <button class="qchip" data-quick="ice_dams">I have ice dams</button>
+      <button class="qchip" data-quick="blown_attic">Blown-in attic cost</button>
+      <button class="qchip" data-quick="removal">Cost to remove insulation</button>
+      <button class="qchip" data-quick="spray">Spray foam cost</button>
+    </div>
+
+    <!-- quick answer card -->
+    <div class="answer-card" id="answerCard">
+      <h3 id="acTitle"></h3>
+      <p id="acBody"></p>
+    </div>
+
+    <div class="calc">
+      <!-- INPUT PANEL -->
+      <div class="calc-input">
+        <div class="ci-head">
+          <div class="ci-title">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h8M8 14h3M8 18h3"/></svg>
+            Project Details
+          </div>
+          <div class="unit-toggle" role="group" aria-label="Units">
+            <button id="unitFt" class="on" type="button">ft²</button>
+            <button id="unitM" type="button">m²</button>
+          </div>
+        </div>
+
+        <div class="calc-grid2">
+          <div class="cfield">
+            <label for="calcArea" id="areaLabel">Area (ft²)</label>
+            <div class="cinput">
+              <input id="calcArea" type="number" min="50" step="50" value="2000" inputmode="numeric"/>
+              <div class="stepper">
+                <button type="button" data-step="area" data-dir="1" aria-label="Increase area"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M18 15l-6-6-6 6"/></svg></button>
+                <button type="button" data-step="area" data-dir="-1" aria-label="Decrease area"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 9l6 6 6-6"/></svg></button>
+              </div>
+            </div>
+          </div>
+          <div class="cfield">
+            <label for="calcR">Target R-Value</label>
+            <div class="cinput">
+              <input id="calcR" type="number" min="11" max="60" step="1" value="49" inputmode="numeric"/>
+              <div class="stepper">
+                <button type="button" data-step="r" data-dir="1" aria-label="Increase R-value"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M18 15l-6-6-6 6"/></svg></button>
+                <button type="button" data-step="r" data-dir="-1" aria-label="Decrease R-value"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M6 9l6 6 6-6"/></svg></button>
+              </div>
+            </div>
+          </div>
+          <div class="cfield">
+            <label for="calcLoc">Location</label>
+            <div class="cinput">
+              <select id="calcLoc">
+                <option value="attic" data-r="49">Attic (R-49)</option>
+                <option value="wall" data-r="15">Walls (R-15)</option>
+                <option value="crawl" data-r="19">Crawl space (R-19)</option>
+                <option value="basement" data-r="15">Basement (R-15)</option>
+                <option value="floor" data-r="30">Floor (R-30)</option>
+              </select>
+              <span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></span>
+            </div>
+          </div>
+          <div class="cfield">
+            <label for="calcMat">Material</label>
+            <div class="cinput">
+              <select id="calcMat">
+                <option value="blown_cellulose">Blown-In Cellulose</option>
+                <option value="blown_fiberglass">Blown-In Fiberglass</option>
+                <option value="fiberglass_batt">Fiberglass Batts</option>
+                <option value="mineral_wool">Mineral Wool</option>
+                <option value="open_cell">Open-Cell Spray Foam</option>
+                <option value="closed_cell">Closed-Cell Spray Foam</option>
+                <option value="rigid_foam" selected>Rigid Foam Board</option>
+              </select>
+              <span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></span>
+            </div>
+          </div>
+        </div>
+
+        <button class="adv-toggle" id="advToggle" type="button" aria-expanded="false">
+          <span class="l"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h7"/><circle cx="18" cy="12" r="2"/><circle cx="13" cy="18" r="2"/></svg> Show advanced options</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" id="advChev"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="adv-body" id="advBody">
+          <label class="slider-label" for="calcInstall" style="display:block">Installation</label>
+          <div class="cinput">
+            <select id="calcInstall">
+              <option value="standard">Standard Installation</option>
+              <option value="retrofit">Retrofit / existing home</option>
+              <option value="difficult">Difficult access (tight or multi-story)</option>
+            </select>
+            <span class="chev"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg></span>
+          </div>
+          <div class="slider-label">Waste Factor: <span id="wasteVal">10</span>%</div>
+          <input type="range" id="calcWaste" min="0" max="25" step="1" value="10"/>
+          <div class="slider-hint">Use more for cuts, cavities, and awkward access</div>
+          <div class="adv-checks">
+            <label class="ccheck"><input type="checkbox" id="calcRemoval"/> Old insulation removal</label>
+            <label class="ccheck"><input type="checkbox" id="calcVapor"/> Vapor barrier</label>
+          </div>
+        </div>
+
+        <button class="calc-go" id="calcGo" type="button">Calculate Cost <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      </div>
+
+      <!-- RESULT PANEL -->
+      <div class="calc-result">
+        <div class="cr-label">Estimated Total Cost</div>
+        <div class="cr-total" id="crTotal">$0</div>
+        <div class="cr-spec" id="crSpec">—</div>
+        <div class="cr-range" id="crRange">Typical range: —</div>
+
+        <div class="cr-split">
+          <div class="cr-cell">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></div>
+            <div class="v" id="crMat">$0</div>
+            <div class="k">Materials</div>
+          </div>
+          <div class="cr-cell">
+            <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 7l3 3-9 9-3-3z"/><path d="M17 10l2-2a2.8 2.8 0 0 0-4-4l-2 2"/></svg></div>
+            <div class="v" id="crLabor">$0</div>
+            <div class="k">Labor</div>
+          </div>
+        </div>
+
+        <div class="cr-roi">
+          <div class="rh"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg> Return on Investment</div>
+          <div class="rg">
+            <div><div class="v" id="crPayback">—</div><div class="k">Payback period</div></div>
+            <div><div class="v" id="crSavings">—</div><div class="k">Energy savings</div></div>
+          </div>
+        </div>
+
+        <button class="cr-cta" data-link="contact" id="crQuote">Get this quoted free <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="cr-life"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2L3 14h7l-1 8 10-12h-7z"/></svg> Lifetime savings: <b id="crLife">—</b></div>
+        <div class="cr-disc"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg> Rough estimate for planning only — not a quote or professional advice.</div>
+      </div>
+    </div>
+
+    <p class="muted" style="font-size:.88rem;margin-top:18px;max-width:80ch">Connecticut labor and material rates run a little above the national average. These figures are ballparks to help you budget and compare options — your real price depends on your home's condition, access, and the scope of work. <button class="linkish" data-link="contact" style="color:var(--brand);font-weight:600;background:none;border:none;cursor:pointer;padding:0;font-family:inherit">Book a free assessment</button> for an exact number.</p>
+  </div>
+</section>
+
+<!-- ============================================================= -->
+<!-- VIEW: SERVICES                                                -->
+<!-- ============================================================= -->
+<section class="view" data-view="services">
+  <div class="section">
+    <div class="wrap">
+      <p class="eyebrow">Our services</p>
+      <h2 style="margin-top:12px;max-width:24ch">Whole-home insulation, done right — from the attic down to the crawl space.</h2>
+      <p class="lead">Every home loses heat differently. We start by finding where yours leaks, then fix the areas that give you the biggest return in comfort and savings.</p>
+
+      <div class="svc-grid" style="grid-template-columns:repeat(2,1fr)">
+        <!-- attic -->
+        <div class="svc-card">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+          <h3>Attic insulation</h3>
+          <p>The attic is where most Connecticut homes bleed the most heat. We air-seal the attic floor first, then add blown-in cellulose or fiberglass to bring you up to R-49–R-60 — the level recommended for our climate.</p>
+          <div class="svc-benefits"><span class="chip">Lower heating bills</span><span class="chip">Fewer ice dams</span><span class="chip">Comfortable upstairs</span></div>
+          <div class="beforeafter"><div class="ba">Before photo</div><div class="ba">After photo</div></div>
+          <a class="svc-link" href="https://www.nealoninsulation.com/attic-insulation" target="_blank" rel="noopener">Attic insulation details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+
+        <!-- wall -->
+        <div class="svc-card">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg></div>
+          <h3>Wall insulation</h3>
+          <p>Older homes often have empty or thin wall cavities. We dense-pack <a href="https://www.nealoninsulation.com/cellulose-insulation" target="_blank" rel="noopener" style="color:var(--brand);font-weight:600">cellulose</a> through small, patched holes — no tearing out drywall — for warmer, quieter rooms.</p>
+          <div class="svc-benefits"><span class="chip">Warmer walls</span><span class="chip">Less street noise</span><span class="chip">No demolition</span></div>
+          <div class="beforeafter"><div class="ba">Before photo</div><div class="ba">After photo</div></div>
+          <a class="svc-link" href="https://www.nealoninsulation.com/fiberglass-insulation" target="_blank" rel="noopener">Wall &amp; fiberglass options <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+
+        <!-- crawl -->
+        <div class="svc-card">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 20h20M4 20V8l8-5 8 5v12"/></svg></div>
+          <h3>Crawl space insulation</h3>
+          <p>Cold floors and musty smells often start in a vented crawl space. We seal and insulate it to keep floors warm, cut moisture, and stop cold air from being pulled up into your living space.</p>
+          <div class="svc-benefits"><span class="chip">Warm floors</span><span class="chip">Less moisture &amp; mold risk</span><span class="chip">Better air</span></div>
+          <div class="beforeafter"><div class="ba">Before photo</div><div class="ba">After photo</div></div>
+          <a class="svc-link" href="https://www.nealoninsulation.com/crawl-space-insulation" target="_blank" rel="noopener">Crawl space details <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+
+        <!-- air sealing / spray foam -->
+        <div class="svc-card">
+          <div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 5l14 14M19 5L5 19"/></svg></div>
+          <h3>Air sealing &amp; spray foam</h3>
+          <p>Insulation slows heat; air sealing stops drafts. We seal the hidden gaps around top plates, ducts, and fixtures, and use <a href="https://www.nealoninsulation.com/spray-foam-insulation" target="_blank" rel="noopener" style="color:var(--brand);font-weight:600">spray foam</a> where a tight air-and-moisture seal matters most.</p>
+          <div class="svc-benefits"><span class="chip">Stops drafts</span><span class="chip">Highest ROI step</span><span class="chip">Quieter, healthier</span></div>
+          <div class="beforeafter"><div class="ba">Before photo</div><div class="ba">After photo</div></div>
+          <a class="svc-link" href="https://www.nealoninsulation.com/spray-foam-insulation" target="_blank" rel="noopener">Spray foam &amp; air sealing <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+
+      <!-- removal callout -->
+      <div style="margin-top:24px;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;gap:20px;align-items:center;flex-wrap:wrap">
+        <div style="flex:1;min-width:240px">
+          <h3 style="font-size:1.2rem">Old, damaged or moldy insulation?</h3>
+          <p class="muted" style="margin-top:8px">We safely remove old, pest-damaged, or water-stained insulation before installing new — so you're not just burying a problem.</p>
+        </div>
+        <a class="btn btn-ghost" href="https://www.nealoninsulation.com/insulation-removal" target="_blank" rel="noopener">Insulation removal <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- BENEFITS -->
+  <div class="section" style="background:var(--mist);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)">
+    <div class="wrap">
+      <p class="eyebrow">Why it's worth it</p>
+      <h2 style="margin-top:12px">Good insulation pays you back four ways.</h2>
+      <div class="lossgrid" style="margin-top:36px">
+        <div class="losscard" style="background:#fff">
+          <div class="ic" style="width:44px;height:44px;border-radius:11px;background:var(--mist);color:var(--brand);display:flex;align-items:center;justify-content:center;margin-bottom:14px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+          <h3>Lower energy bills</h3>
+          <p>Stop paying to heat air that leaks straight out. Many homeowners see the difference on their very next bill.</p>
+        </div>
+        <div class="losscard" style="background:#fff">
+          <div class="ic" style="width:44px;height:44px;border-radius:11px;background:var(--mist);color:var(--brand);display:flex;align-items:center;justify-content:center;margin-bottom:14px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg></div>
+          <h3>Year-round comfort</h3>
+          <p>No more freezing bedrooms in January or stuffy ones in July. Even temperatures, floor to ceiling.</p>
+        </div>
+        <div class="losscard" style="background:#fff">
+          <div class="ic" style="width:44px;height:44px;border-radius:11px;background:var(--mist);color:var(--brand);display:flex;align-items:center;justify-content:center;margin-bottom:14px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div>
+          <h3>Higher resale value</h3>
+          <p>Energy efficiency is a selling point. A documented insulation upgrade is a real asset at closing.</p>
+        </div>
+        <div class="losscard" style="background:#fff">
+          <div class="ic" style="width:44px;height:44px;border-radius:11px;background:var(--mist);color:var(--brand);display:flex;align-items:center;justify-content:center;margin-bottom:14px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Smaller footprint</h3>
+          <p>Using less energy means fewer emissions. Comfort and lower bills that are easier on the planet.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PRICING FACTORS (the client's educational copy) -->
+  <div class="section">
+    <div class="wrap" style="max-width:840px">
+      <p class="eyebrow">Honest pricing</p>
+      <h2 style="margin-top:12px">How homeowners should think about insulation pricing.</h2>
+      <p class="lead">Insulation costs aren't one-size-fits-all. We'd rather explain the factors than throw out a number that turns out to be wrong. A few key things drive the price:</p>
+
+      <div style="margin-top:30px;display:grid;gap:14px">
+        <div class="reco" style="background:#fff">
+          <div class="rank" style="background:var(--warm-2)">1</div>
+          <div><h4>Type of insulation</h4><p><a href="https://www.nealoninsulation.com/fiberglass-insulation" target="_blank" rel="noopener" style="color:var(--brand);font-weight:600">Fiberglass batts</a>, <a href="https://www.nealoninsulation.com/cellulose-insulation" target="_blank" rel="noopener" style="color:var(--brand);font-weight:600">blown-in cellulose</a>, and <a href="https://www.nealoninsulation.com/spray-foam-insulation" target="_blank" rel="noopener" style="color:var(--brand);font-weight:600">spray foam</a> all come with different price tags and performance levels.</p></div>
+        </div>
+        <div class="reco" style="background:#fff">
+          <div class="rank" style="background:var(--warm-2)">2</div>
+          <div><h4>Square footage</h4><p>A 600 sq. ft. attic is a very different job than a 1,200 sq. ft. colonial.</p></div>
+        </div>
+        <div class="reco" style="background:#fff">
+          <div class="rank" style="background:var(--warm-2)">3</div>
+          <div><h4>Existing conditions</h4><p>Do you need to <a href="https://www.nealoninsulation.com/insulation-removal" target="_blank" rel="noopener" style="color:var(--brand);font-weight:600">remove old insulation</a> first? Any moisture or mold to deal with?</p></div>
+        </div>
+        <div class="reco" style="background:#fff">
+          <div class="rank" style="background:var(--warm-2)">4</div>
+          <div><h4>Labor and access</h4><p>Tight <a href="https://www.nealoninsulation.com/attic-insulation" target="_blank" rel="noopener" style="color:var(--brand);font-weight:600">attics</a>, odd-shaped <a href="https://www.nealoninsulation.com/crawl-space-insulation" target="_blank" rel="noopener" style="color:var(--brand);font-weight:600">crawl spaces</a>, or multi-story walls can add to labor costs.</p></div>
+        </div>
+        <div class="reco" style="background:#fff">
+          <div class="rank" style="background:var(--warm-2)">5</div>
+          <div><h4>Location</h4><p>Connecticut labor and material rates aren't the same as Texas or California.</p></div>
+        </div>
+      </div>
+
+      <div class="center" style="margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap">
+        <button class="btn btn-warm btn-lg" data-link="calculator">Get a ballpark with the calculator</button>
+        <button class="btn btn-ghost btn-lg" data-link="contact">Request an exact quote</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================= -->
+<!-- VIEW: CONTACT                                                 -->
+<!-- ============================================================= -->
+<section class="view" data-view="contact">
+  <div class="wrap contact-shell">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p class="eyebrow">Free in-home quote</p>
+        <h1 style="margin-top:10px">Let's make your home warmer.</h1>
+        <p class="lead">Tell us a little about your home and we'll schedule a free, no-pressure assessment. We'll measure, look for hidden problem areas, and give you an honest, exact price.</p>
+        <div class="contact-list">
+          <div class="cinfo"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1 .37 1.96.72 2.88a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.2-1.2a2 2 0 0 1 2.11-.45c.92.35 1.88.59 2.88.72A2 2 0 0 1 22 16.92z"/></svg></div><div><b>(203) 000-0000</b><span>Call or text — we usually reply same day</span></div></div>
+          <div class="cinfo"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg></div><div><b>hello@nealoninsulation.com</b><span>Send photos of your problem areas if you have them</span></div></div>
+          <div class="cinfo"><div class="ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b>Proudly serving Connecticut</b><span>Add your towns / service radius here</span></div></div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <div id="contactFormWrap">
+          <h2>Request your free quote</h2>
+          <p class="muted" style="font-size:.95rem;margin-bottom:6px">Takes under a minute.</p>
+          <form id="contactForm" novalidate>
+            <div class="field"><label for="cf-name">Full name</label><input id="cf-name" name="name" autocomplete="name" placeholder="Jane Homeowner"/></div>
+            <div class="field two">
+              <div><label for="cf-email">Email</label><input id="cf-email" name="email" type="email" autocomplete="email" placeholder="jane@email.com"/></div>
+              <div><label for="cf-phone">Phone</label><input id="cf-phone" name="phone" type="tel" autocomplete="tel" placeholder="(203) 555-0123"/></div>
+            </div>
+            <div class="field two">
+              <div><label for="cf-zip">ZIP code</label><input id="cf-zip" name="zip" inputmode="numeric" autocomplete="postal-code" placeholder="06010"/></div>
+              <div><label for="cf-interest">I'm interested in</label>
+                <select id="cf-interest" name="interest">
+                  <option>Not sure — help me figure it out</option>
+                  <option>Attic insulation</option>
+                  <option>Wall insulation</option>
+                  <option>Crawl space insulation</option>
+                  <option>Air sealing / spray foam</option>
+                  <option>Insulation removal</option>
+                  <option>Ice dam problems</option>
+                </select>
+              </div>
+            </div>
+            <div class="field"><label for="cf-msg">What's going on with your home? <span class="muted" style="font-weight:400">(optional)</span></label><textarea id="cf-msg" name="message" rows="3" placeholder="e.g. Upstairs is freezing in winter and our bills keep climbing."></textarea></div>
+            <div class="form-err" id="contactErr"></div>
+            <button class="btn btn-primary btn-block btn-lg" type="submit" style="margin-top:18px">Request my free quote</button>
+            <p class="form-note"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg> No spam, no selling your data. Just a real person getting back to you.</p>
+          </form>
+        </div>
+        <div class="thanks" id="contactThanks">
+          <div class="check"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg></div>
+          <h2>Thanks — we've got it!</h2>
+          <p>Your request is on its way to the Nealon Insulation team. We'll reach out shortly to set up your free in-home assessment. Keep an eye on your phone and email.</p>
+          <button class="btn btn-ghost" data-link="home" style="margin-top:22px">Back to home</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================================================= -->
+<!-- FOOTER                                                        -->
+<!-- ============================================================= -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="color:#fff">
+          <svg class="mark" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#1F7A63"/><path d="M16 6l8 6v3l-8-6-8 6v-3l8-6z" fill="#E6A23C"/><path d="M16 13l8 6v6l-8-6-8 6v-6l8-6z" fill="#fff" opacity=".9"/></svg>
+          Nealon Insulation
+        </div>
+        <p class="foot-about">Helping Connecticut homeowners stay warmer, cut energy bills, and live more comfortably — one well-insulated home at a time.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Services</h4>
+        <a href="https://www.nealoninsulation.com/attic-insulation" target="_blank" rel="noopener">Attic insulation</a>
+        <a href="https://www.nealoninsulation.com/crawl-space-insulation" target="_blank" rel="noopener">Crawl space insulation</a>
+        <a href="https://www.nealoninsulation.com/spray-foam-insulation" target="_blank" rel="noopener">Spray foam insulation</a>
+        <a href="https://www.nealoninsulation.com/cellulose-insulation" target="_blank" rel="noopener">Cellulose insulation</a>
+        <a href="https://www.nealoninsulation.com/fiberglass-insulation" target="_blank" rel="noopener">Fiberglass insulation</a>
+        <a href="https://www.nealoninsulation.com/insulation-removal" target="_blank" rel="noopener">Insulation removal</a>
+      </div>
+      <div class="foot-col">
+        <h4>Tools</h4>
+        <button class="linkish" data-link="assessment">Energy assessment</button>
+        <button class="linkish" data-link="calculator">Cost calculator</button>
+        <button class="linkish" data-link="services">All services</button>
+        <button class="linkish" data-link="contact">Get a quote</button>
+      </div>
+      <div class="foot-col">
+        <h4>Contact</h4>
+        <a href="tel:+12030000000">(203) 000-0000</a>
+        <a href="mailto:hello@nealoninsulation.com">hello@nealoninsulation.com</a>
+        <span style="color:#86a59d;font-size:.94rem">Serving Connecticut</span>
+      </div>
+    </div>
+    <p class="foot-disc">Savings figures, energy-efficiency scores, and cost estimates shown on this site are rough approximations based on the information you provide, typical homes, and published industry ranges. They are for educational and planning purposes only and are not inspections, energy audits, guarantees of savings, or price quotes. Your actual results and price depend on your home's specific conditions and will be confirmed during a free in-home assessment.</p>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Nealon Insulation. All rights reserved.</span>
+      <span>Built for Connecticut homes ❄️</span>
+    </div>
+  </div>
+</footer>
+
+<!-- EMBED MODAL -->
+<div class="modal-bg" id="embedModal" role="dialog" aria-modal="true" aria-labelledby="embedTitle">
+  <div class="modal">
+    <h3 id="embedTitle">Embed the cost calculator</h3>
+    <p>Paste this snippet into any page to embed this tool. It points to wherever you host this file.</p>
+    <pre id="embedCode">&lt;iframe src="https://www.nealoninsulation.com/" width="100%" height="900" style="border:0;border-radius:16px" title="Insulation Cost Calculator"&gt;&lt;/iframe&gt;</pre>
+    <div class="mrow">
+      <button class="btn btn-ghost" id="embedCopy">Copy code</button>
+      <button class="btn btn-primary" id="embedClose">Done</button>
+    </div>
+  </div>
+</div>
+
+<script>
+/* =================================================================
+   CONFIG — EDIT THESE
+   ================================================================= */
+const BUSINESS = {
+  name: "Nealon Insulation",
+  phone: "(203) 000-0000",
+  email: "hello@nealoninsulation.com",
+  domain: "https://www.nealoninsulation.com"
+};
+
+/* Where leads are sent. Paste a webhook (Zapier/Make/your CRM) or a
+   form endpoint (e.g. Formspree: https://formsptbdnoendpoint).
+   Leave "" to use the email fallback only. */
+const LEAD_WEBHOOK_URL = "";
+
+/* PRICING — all rough CT-leaning ballparks. EDIT to your real rates.
+   matPerBdFt = materials $ per board-foot (1 sq ft x 1 inch thick).
+   rPerInch   = R-value gained per inch.
+   laborPerSqft = installed labor $ per sq ft (before access multiplier). */
+const MATERIALS = {
+  fiberglass_batt:  { label:"Fiberglass Batts",        rPerInch:3.1, matPerBdFt:0.28, laborPerSqft:0.70, link:"/fiberglass-insulation" },
+  blown_fiberglass: { label:"Blown-In Fiberglass",     rPerInch:2.6, matPerBdFt:0.30, laborPerSqft:0.85, link:"/fiberglass-insulation" },
+  blown_cellulose:  { label:"Blown-In Cellulose",      rPerInch:3.5, matPerBdFt:0.32, laborPerSqft:0.90, link:"/cellulose-insulation" },
+  mineral_wool:     { label:"Mineral Wool",            rPerInch:3.3, matPerBdFt:0.52, laborPerSqft:0.95, link:"" },
+  open_cell:        { label:"Open-Cell Spray Foam",    rPerInch:3.6, matPerBdFt:0.50, laborPerSqft:1.40, link:"/spray-foam-insulation" },
+  closed_cell:      { label:"Closed-Cell Spray Foam",  rPerInch:6.5, matPerBdFt:1.10, laborPerSqft:1.70, link:"/spray-foam-insulation" },
+  rigid_foam:       { label:"Rigid Foam Board",        rPerInch:5.0, matPerBdFt:0.30, laborPerSqft:0.80, link:"" }
+};
+const INSTALL_MULT = { standard:1.0, retrofit:1.2, difficult:1.4 };
+const CT_FACTOR = 1.10;            // Connecticut cost-of-work bump
+const REMOVAL_PER_SQFT = 1.75;     // old insulation removal $/sq ft
+const VAPOR_PER_SQFT = 0.85;       // vapor barrier add $/sq ft
+const SAVINGS_PER_SQFT_YR = {      // est. annual energy $ saved per sq ft upgraded (CT climate, rough)
+  attic:0.16, wall:0.11, crawl:0.10, basement:0.09, floor:0.10
+};
+const LIFESPAN_YRS = 30;
+
+/* =================================================================
+   ROUTER
+   ================================================================= */
+const views = document.querySelectorAll('.view');
+const navAnchors = document.querySelectorAll('.nav-links a');
+function navigate(name, opts={}){
+  views.forEach(v=>v.classList.toggle('active', v.dataset.view===name));
+  navAnchors.forEach(a=>a.classList.toggle('active', a.dataset.link===name));
+  if(history.replaceState) history.replaceState(null,'',  '#'+name);
+  if(!opts.keepScroll) window.scrollTo({top:0,behavior:'instant' in window ? 'instant':'auto'});
+  // close mobile menu
+  document.getElementById('navLinks').classList.remove('open');
+  document.getElementById('menuBtn').setAttribute('aria-expanded','false');
+  // move focus to main for a11y
+  const main=document.getElementById('main'); main.setAttribute('tabindex','-1'); main.focus({preventScroll:true});
+}
+document.addEventListener('click', e=>{
+  const t = e.target.closest('[data-link]');
+  if(t){ e.preventDefault(); navigate(t.dataset.link); }
+});
+window.addEventListener('hashchange', ()=>{
+  const h=location.hash.replace('#',''); if(h && document.querySelector('.view[data-view="'+h+'"]')) navigate(h);
+});
+// initial hash
+(()=>{ const h=location.hash.replace('#',''); if(h && document.querySelector('.view[data-view="'+h+'"]')) navigate(h,{keepScroll:true}); })();
+
+// mobile menu
+document.getElementById('menuBtn').addEventListener('click', function(){
+  const links=document.getElementById('navLinks');
+  const open=links.classList.toggle('open');
+  this.setAttribute('aria-expanded', open?'true':'false');
+});
+
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* =================================================================
+   LEAD SUBMISSION (webhook + email fallback)
+   ================================================================= */
+async function submitLead(payload){
+  payload.timestamp = new Date().toISOString();
+  payload.source_url = location.href;
+  if(LEAD_WEBHOOK_URL && /^https?:\/\//.test(LEAD_WEBHOOK_URL)){
+    try{
+      await fetch(LEAD_WEBHOOK_URL, {
+        method:'POST',
+        headers:{'Content-Type':'application/json'},
+        body:JSON.stringify(payload)
+      });
+    }catch(err){ console.warn('Lead webhook failed (UX continues):', err); }
+  }
+  // Always resolve so the user still sees confirmation. The data is
+  // also recoverable via the mailto fallback below.
+  return true;
+}
+function mailtoFallback(payload){
+  const lines = Object.entries(payload).map(([k,v])=>k+': '+v).join('%0D%0A');
+  return 'mailto:'+BUSINESS.email+'?subject='+encodeURIComponent('New lead — '+(payload.source||'website'))+'&body='+lines;
+}
+const isEmail = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+const isPhone = v => v.replace(/\D/g,'').length>=10;
+const isZip   = v => /^\d{5}(-\d{4})?$/.test(v.trim());
+
+/* =================================================================
+   ASSESSMENT QUIZ
+   ================================================================= */
+const QUESTIONS = [
+  { id:'age', type:'radio', prompt:'How old is your home?',
+    help:"Older homes were built before modern insulation codes — a good clue to where heat is escaping.",
+    options:[
+      {v:'pre1960', t:'Built before 1960'},
+      {v:'1960_1989', t:'1960 – 1989'},
+      {v:'1990_2009', t:'1990 – 2009'},
+      {v:'2010_plus', t:'2010 or newer'},
+      {v:'unsure', t:"I'm not sure"}
+    ]},
+  { id:'sqft', type:'radio', prompt:"Roughly how big is your home?",
+    help:"A ballpark is fine — total finished living space.",
+    options:[
+      {v:'u1000', t:'Under 1,000 sq ft'},
+      {v:'1000_1999', t:'1,000 – 1,999 sq ft'},
+      {v:'2000_2999', t:'2,000 – 2,999 sq ft'},
+      {v:'3000_plus', t:'3,000+ sq ft'}
+    ]},
+  { id:'stories', type:'radio', prompt:'How many stories is it?',
+    options:[
+      {v:'1', t:'1 story'},
+      {v:'2', t:'2 stories'},
+      {v:'3', t:'3 or more'}
+    ]},
+  { id:'attic', type:'radio', prompt:'What does your attic insulation look like?',
+    help:"Peek in the attic hatch if you can — even a rough guess helps.",
+    options:[
+      {v:'none', t:'None, or bare joists showing', s:'Little to no insulation'},
+      {v:'thin', t:'A thin or patchy layer', s:'You can see the joists poking through'},
+      {v:'good', t:'A good, deep layer', s:'Joists are well buried'},
+      {v:'unsure', t:"I haven't looked / not sure"}
+    ]},
+  { id:'walls', type:'radio', prompt:'Are your exterior walls insulated?',
+    help:"In older homes, walls are often empty — a common hidden source of cold.",
+    options:[
+      {v:'none', t:'Probably not / older home', s:'Walls feel cold to the touch'},
+      {v:'some', t:'Some insulation', s:'Partially done or unsure of depth'},
+      {v:'well', t:'Well insulated', s:'Newer build or already upgraded'},
+      {v:'unsure', t:"Not sure"}
+    ]},
+  { id:'crawl', type:'radio', prompt:"What's under your main floor?",
+    options:[
+      {v:'vented', t:'A vented / unsealed crawl space', s:'Floors feel cold in winter'},
+      {v:'basement', t:'An unfinished basement'},
+      {v:'sealed', t:'A sealed &amp; insulated crawl or basement'},
+      {v:'slab', t:'Concrete slab (no crawl/basement)'},
+      {v:'unsure', t:"Not sure"}
+    ]},
+  { id:'problems', type:'check', prompt:'Which of these sound familiar?',
+    help:"Pick all that apply — these point us to the leaks.",
+    options:[
+      {v:'drafts', t:'Drafts you can feel'},
+      {v:'cold_floors', t:'Cold floors'},
+      {v:'uneven', t:'Rooms that never match (too hot / too cold)'},
+      {v:'high_bills', t:'High or rising energy bills'},
+      {v:'ice_dams', t:'Ice dams or icicles in winter'},
+      {v:'cold_walls', t:'Walls that feel cold to the touch'},
+      {v:'none', t:'None of these', exclusive:true}
+    ]},
+  { id:'hvac', type:'radio', prompt:'How do you heat &amp; cool your home?',
+    options:[
+      {v:'furnace', t:'Forced-air furnace'},
+      {v:'heatpump', t:'Heat pump'},
+      {v:'boiler', t:'Boiler &amp; radiators / baseboard hot water'},
+      {v:'electric', t:'Electric baseboard'},
+      {v:'other', t:'Other / not sure'}
+    ]},
+  { id:'spend', type:'radio', prompt:'About how much do you spend on energy each month?',
+    help:"Average across the year if it swings with the seasons. This helps size your savings range.",
+    options:[
+      {v:'u100', t:'Under $100'},
+      {v:'100_200', t:'$100 – $200'},
+      {v:'200_350', t:'$200 – $350'},
+      {v:'350_plus', t:'$350+'},
+      {v:'unsure', t:"Not sure"}
+    ]}
+];
+
+const answers = {};
+let stepIndex = 0;
+const qCard = document.getElementById('qCard');
+const qErr = document.getElementById('qErr');
+const qBack = document.getElementById('qBack');
+const qNext = document.getElementById('qNext');
+
+function renderStep(){
+  const q = QUESTIONS[stepIndex];
+  qErr.textContent='';
+  const total = QUESTIONS.length;
+  const pct = Math.round((stepIndex/total)*100);
+  document.getElementById('stepLabel').textContent = 'Question '+(stepIndex+1)+' of '+total;
+  document.getElementById('stepPct').textContent = pct+'%';
+  const fill = document.getElementById('progressFill');
+  fill.style.width = pct+'%'; fill.setAttribute('aria-valuenow', pct);
+
+  const checkIcon = '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg>';
+  let html = '<fieldset><legend>'+q.prompt+'</legend>';
+  if(q.help) html += '<p class="q-help">'+q.help+'</p>';
+  html += '<div class="options">';
+  const cur = answers[q.id];
+  q.options.forEach(o=>{
+    const inputType = q.type==='check' ? 'checkbox' : 'radio';
+    const checked = q.type==='check' ? (Array.isArray(cur)&&cur.includes(o.v)) : (cur===o.v);
+    html += '<label class="opt '+(q.type==='check'?'check':'')+'">'
+      + '<input type="'+inputType+'" name="'+q.id+'" value="'+o.v+'"'+(o.exclusive?' data-exclusive="1"':'')+(checked?' checked':'')+'>'
+      + '<span class="box">'+checkIcon+'</span>'
+      + '<span class="txt">'+o.t+(o.s?'<small>'+o.s+'</small>':'')+'</span>'
+      + '</label>';
+  });
+  html += '</div></fieldset>';
+  qCard.innerHTML = html;
+
+  qBack.disabled = stepIndex===0;
+  qNext.innerHTML = stepIndex===QUESTIONS.length-1
+    ? 'See my results <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>'
+    : 'Continue <svg class="arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>';
+
+  // exclusive checkbox handling
+  if(q.type==='check'){
+    qCard.querySelectorAll('input[type=checkbox]').forEach(cb=>{
+      cb.addEventListener('change', ()=>{
+        if(cb.dataset.exclusive && cb.checked){
+          qCard.querySelectorAll('input[type=checkbox]').forEach(o=>{ if(o!==cb) o.checked=false; });
+        } else if(cb.checked){
+          const ex = qCard.querySelector('input[data-exclusive]'); if(ex) ex.checked=false;
+        }
+      });
+    });
+  }
+  // enter-to-advance on radios
+  qCard.querySelectorAll('input').forEach(inp=>{
+    inp.addEventListener('keydown', e=>{ if(e.key==='Enter'){ e.preventDefault(); goNext(); }});
+  });
+}
+
+function collectStep(){
+  const q = QUESTIONS[stepIndex];
+  if(q.type==='check'){
+    answers[q.id] = [...qCard.querySelectorAll('input:checked')].map(i=>i.value);
+  } else {
+    const sel = qCard.querySelector('input:checked');
+    answers[q.id] = sel ? sel.value : null;
+  }
+}
+function validStep(){
+  const q = QUESTIONS[stepIndex];
+  if(q.type==='check') return true; // allow "none"
+  return !!qCard.querySelector('input:checked');
+}
+function goNext(){
+  if(!validStep()){ qErr.textContent='Pick an option to continue.'; return; }
+  collectStep();
+  if(stepIndex < QUESTIONS.length-1){ stepIndex++; renderStep(); }
+  else { buildResults(); navigate('results'); }
+}
+function goBack(){ collectStep(); if(stepIndex>0){ stepIndex--; renderStep(); } }
+qNext.addEventListener('click', goNext);
+qBack.addEventListener('click', goBack);
+renderStep();
+
+/* =================================================================
+   SCORING ENGINE
+   ================================================================= */
+function computeResults(a){
+  let attic=18, walls=18, crawl=18, air=14;
+  const ageBump = {pre1960:30,'1960_1989':22,'1990_2009':10,'2010_plus':2,unsure:14}[a.age] ?? 14;
+  attic += ageBump*0.5; walls += ageBump; crawl += ageBump*0.45; air += ageBump*0.8;
+
+  attic += {none:55, thin:35, good:4, unsure:28}[a.attic] ?? 28;
+  walls += {none:50, some:26, well:4, unsure:26}[a.walls] ?? 26;
+  crawl += {vented:45, basement:28, sealed:4, slab:0, unsure:24}[a.crawl] ?? 24;
+
+  const p = a.problems || [];
+  if(p.includes('drafts')){ air+=22; walls+=8; }
+  if(p.includes('cold_floors')){ crawl+=26; }
+  if(p.includes('uneven')){ air+=12; walls+=10; attic+=8; }
+  if(p.includes('high_bills')){ attic+=8; walls+=8; air+=6; }
+  if(p.includes('ice_dams')){ attic+=22; air+=12; }
+  if(p.includes('cold_walls')){ walls+=18; }
+
+  const clamp = x => Math.max(0, Math.min(100, Math.round(x)));
+  attic=clamp(attic); walls=clamp(walls); crawl=clamp(crawl); air=clamp(air);
+
+  const loss = clamp(attic*0.32 + air*0.26 + walls*0.24 + crawl*0.18);
+  const score = clamp(100 - loss);
+
+  let band;
+  if(score>=78) band={key:'efficient', label:'Efficient', color:'#1F7A63', bg:'#E6EFE9',
+    title:'Your home is in good shape.',
+    text:"Nice — your home is holding heat better than most. There may still be a few quick wins (air sealing is almost always worth it), but you're ahead of the pack."};
+  else if(score>=58) band={key:'moderate', label:'Some room to improve', color:'#2C6E8F', bg:'#E4EEF2',
+    title:'A few targeted fixes could make a real difference.',
+    text:"Your home is doing okay, but a couple of weak spots are likely costing you comfort and money. Focusing on the areas below is usually the smart, high-return move."};
+  else if(score>=38) band={key:'leaky', label:'Leaky', color:'#D07B22', bg:'#FBEFD9',
+    title:"Your home is losing more energy than it should.",
+    text:"There's a good amount of heat escaping here. The good news: that means a clear opportunity. Sealing and insulating the areas below could noticeably cut your bills and warm things up."};
+  else band={key:'very_leaky', label:'Very leaky', color:'#C7522A', bg:'#FbE6DD',
+    title:"Your home is working hard to stay comfortable.",
+    text:"Your answers point to significant heat loss. That's frustrating now, but it also means a well-planned insulation upgrade could make one of the biggest comfort-and-savings differences possible."};
+
+  // savings range from monthly spend
+  const spendMid = {u100:80, '100_200':150, '200_350':275, '350_plus':425, unsure:200}[a.spend] ?? 200;
+  const sqftMult = {u1000:0.8, '1000_1999':1.0, '2000_2999':1.15, '3000_plus':1.3}[a.sqft] ?? 1.0;
+  const annual = spendMid*12;
+  const lowPct = 0.04 + (loss/100)*0.10;   // 4%–14%
+  const highPct = 0.10 + (loss/100)*0.18;  // 10%–28%
+  const r25 = x => Math.round(x/25)*25;
+  let saveLow = r25(annual*lowPct*sqftMult);
+  let saveHigh = r25(annual*highPct*sqftMult);
+  if(saveHigh<=saveLow) saveHigh = saveLow+150;
+
+  // recommendations by severity
+  const areaMeta = {
+    attic: { label:'Attic insulation', sub:'Air seal + blown-in to R-49–R-60', link:'/attic-insulation' },
+    air:   { label:'Air sealing', sub:'Seal hidden gaps — the highest-ROI step', link:'/spray-foam-insulation' },
+    walls: { label:'Wall insulation', sub:'Dense-pack cellulose, no demolition', link:'/cellulose-insulation' },
+    crawl: { label:'Crawl space', sub:'Seal &amp; insulate to warm your floors', link:'/crawl-space-insulation' }
+  };
+  const areas = [
+    {key:'attic', sev:attic, ...areaMeta.attic, color:'#C7522A'},
+    {key:'air',   sev:air,   ...areaMeta.air,   color:'#D07B22'},
+    {key:'walls', sev:walls, ...areaMeta.walls, color:'#E6A23C'},
+    {key:'crawl', sev:crawl, ...areaMeta.crawl, color:'#2C6E8F'}
+  ].sort((x,y)=>y.sev-x.sev);
+
+  return {score, band, areas, saveLow, saveHigh};
+}
+
+let lastResults = null;
+function buildResults(){
+  const res = computeResults(answers);
+  lastResults = res;
+
+  // band pill + summary
+  const pill = document.getElementById('bandPill');
+  pill.textContent = res.band.label;
+  pill.style.background = res.band.bg; pill.style.color = res.band.color;
+  document.getElementById('summaryTitle').textContent = res.band.title;
+  document.getElementById('summaryText').textContent = res.band.text;
+
+  // gauge
+  const arc = document.getElementById('gaugeArc');
+  arc.style.stroke = res.band.color;
+  const circ = 628; // 2*pi*100
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const scoreEl = document.getElementById('scoreNum');
+  if(reduce){
+    arc.style.strokeDashoffset = circ*(1-res.score/100);
+    scoreEl.textContent = res.score;
+  } else {
+    arc.style.transition='none'; arc.style.strokeDashoffset=circ;
+    void arc.offsetWidth;
+    arc.style.transition='stroke-dashoffset 1.4s cubic-bezier(.4,0,.2,1)';
+    requestAnimationFrame(()=>{ arc.style.strokeDashoffset = circ*(1-res.score/100); });
+    // count up
+    let n=0; const target=res.score; const t0=performance.now();
+    (function tick(now){ const p=Math.min(1,(now-t0)/1400); scoreEl.textContent=Math.round(target*(1-Math.pow(1-p,3))); if(p<1) requestAnimationFrame(tick); })(t0);
+  }
+
+  // breakdown
+  const list = document.getElementById('areaList');
+  list.innerHTML = res.areas.map(a=>{
+    const lvl = a.sev>=60?'High':a.sev>=35?'Moderate':'Low';
+    return '<div class="area-row">'
+      +'<div class="name">'+a.label+'<small>'+a.sub+'</small></div>'
+      +'<div class="area-track"><div class="area-fill" data-w="'+a.sev+'" style="background:'+a.color+'"></div></div>'
+      +'<div class="area-tag" style="color:'+a.color+'">'+lvl+'</div>'
+      +'</div>';
+  }).join('');
+  requestAnimationFrame(()=>{ list.querySelectorAll('.area-fill').forEach(f=>{ f.style.width = Math.max(8,f.dataset.w)+'%'; }); });
+
+  // savings teaser values (blurred until unlock)
+  document.getElementById('saveLow').textContent = '$'+res.saveLow.toLocaleString();
+  document.getElementById('saveHigh').textContent = '$'+res.saveHigh.toLocaleString();
+  const teaser = document.getElementById('recoTeaser');
+  teaser.innerHTML = res.areas.slice(0,3).map(a=>
+    '<li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M20 6L9 17l-5-5"/></svg> '+a.label+'</li>'
+  ).join('');
+
+  // reset gate
+  document.getElementById('savingsGate').classList.add('gate-locked');
+  document.getElementById('savingsRight').style.display='';
+  document.getElementById('postUnlock').style.display='none';
+}
+
+/* lead form (results gate) */
+document.getElementById('leadForm').addEventListener('submit', async function(e){
+  e.preventDefault();
+  const err = document.getElementById('leadErr');
+  const name=document.getElementById('lf-name').value.trim();
+  const email=document.getElementById('lf-email').value.trim();
+  const phone=document.getElementById('lf-phone').value.trim();
+  const zip=document.getElementById('lf-zip').value.trim();
+  if(!name){ err.textContent='Please enter your name.'; return; }
+  if(!isEmail(email)){ err.textContent='Please enter a valid email.'; return; }
+  if(!isPhone(phone)){ err.textContent='Please enter a valid phone number.'; return; }
+  if(!isZip(zip)){ err.textContent='Please enter a valid 5-digit ZIP code.'; return; }
+  err.textContent='';
+
+  const payload = {
+    source:'energy-assessment', name, email, phone, zip,
+    score: lastResults.score, band: lastResults.band.label,
+    est_savings: '$'+lastResults.saveLow+'–$'+lastResults.saveHigh+'/yr',
+    top_areas: lastResults.areas.slice(0,3).map(a=>a.key).join(', '),
+    answers: JSON.stringify(answers)
+  };
+  const btn=this.querySelector('button[type=submit]'); btn.textContent='Unlocking…'; btn.disabled=true;
+  await submitLead(payload);
+
+  // unlock
+  document.getElementById('savingsGate').classList.remove('gate-locked');
+  document.getElementById('savingsRight').style.display='none';
+  document.getElementById('postUnlock').style.display='';
+  document.getElementById('postUnlock').scrollIntoView({behavior:'smooth', block:'center'});
+});
+
+/* =================================================================
+   COST CALCULATOR
+   ================================================================= */
+let unit = 'ft'; // 'ft' or 'm'
+const $ = id => document.getElementById(id);
+
+function getAreaSqft(){
+  const raw = parseFloat($('calcArea').value)||0;
+  return unit==='m' ? raw*10.7639 : raw;
+}
+function setUnit(u){
+  const areaInput=$('calcArea'); const cur=parseFloat(areaInput.value)||0;
+  if(u===unit) return;
+  if(u==='m'){ areaInput.value=Math.round(cur/10.7639); } else { areaInput.value=Math.round(cur*10.7639); }
+  unit=u;
+  $('unitFt').classList.toggle('on', u==='ft');
+  $('unitM').classList.toggle('on', u==='m');
+  $('areaLabel').textContent = 'Area ('+(u==='m'?'m²':'ft²')+')';
+  calculate();
+}
+$('unitFt').addEventListener('click', ()=>setUnit('ft'));
+$('unitM').addEventListener('click', ()=>setUnit('m'));
+
+// steppers
+document.querySelectorAll('[data-step]').forEach(b=>{
+  b.addEventListener('click', ()=>{
+    const dir = +b.dataset.dir;
+    if(b.dataset.step==='area'){ const i=$('calcArea'); i.value=Math.max(50,(parseFloat(i.value)||0)+dir*(unit==='m'?10:50)); }
+    else { const i=$('calcR'); i.value=Math.max(11,Math.min(60,(parseInt(i.value)||0)+dir)); }
+    calculate();
+  });
+});
+// location sets a sensible target R
+$('calcLoc').addEventListener('change', function(){
+  const r=this.selectedOptions[0].dataset.r; if(r) $('calcR').value=r; calculate();
+});
+// advanced toggle
+$('advToggle').addEventListener('click', function(){
+  const body=$('advBody'); const open=body.classList.toggle('open');
+  this.setAttribute('aria-expanded', open?'true':'false');
+  this.querySelector('.l').lastChild.textContent = open?' Hide advanced options':' Show advanced options';
+  $('advChev').style.transform = open?'rotate(180deg)':'';
+});
+$('calcWaste').addEventListener('input', function(){ $('wasteVal').textContent=this.value; });
+['calcMat','calcInstall','calcWaste','calcRemoval','calcVapor','calcArea','calcR'].forEach(id=>{
+  $(id).addEventListener('input', calculate);
+  $(id).addEventListener('change', calculate);
+});
+$('calcGo').addEventListener('click', calculate);
+
+const fmt = n => '$'+Math.round(n).toLocaleString();
+function calculate(){
+  const area = getAreaSqft();
+  const targetR = parseInt($('calcR').value)||30;
+  const matKey = $('calcMat').value;
+  const mat = MATERIALS[matKey];
+  const loc = $('calcLoc').value;
+  const install = $('calcInstall').value;
+  const waste = (parseInt($('calcWaste').value)||0)/100;
+
+  const thickness = targetR / mat.rPerInch;          // inches needed
+  const boardFeet = area * thickness;
+  let materials = boardFeet * mat.matPerBdFt * (1+waste);
+  let labor = area * mat.laborPerSqft * (INSTALL_MULT[install]||1) * CT_FACTOR;
+  if($('calcRemoval').checked) labor += area * REMOVAL_PER_SQFT;
+  if($('calcVapor').checked) materials += area * VAPOR_PER_SQFT;
+
+  const total = materials + labor;
+  const low = total*0.85, high = total*1.2;
+
+  $('crTotal').textContent = fmt(total);
+  $('crSpec').textContent = thickness.toFixed(1)+' inches of '+mat.label;
+  $('crRange').textContent = 'Typical range: '+fmt(low)+' – '+fmt(high);
+  $('crMat').textContent = fmt(materials);
+  $('crLabor').textContent = fmt(labor);
+
+  // ROI
+  const annualSavings = area * (SAVINGS_PER_SQFT_YR[loc]||0.10);
+  const payback = annualSavings>0 ? total/annualSavings : 0;
+  $('crSavings').textContent = fmt(annualSavings)+'/yr';
+  $('crPayback').textContent = payback>0 ? Math.round(payback)+' yrs' : '—';
+  const lifetime = annualSavings*LIFESPAN_YRS - total;
+  $('crLife').textContent = lifetime>0 ? fmt(lifetime)+' over '+LIFESPAN_YRS+' yrs' : 'varies';
+}
+calculate();
+
+/* quick-question chips */
+const QUICK = {
+  ice_dams: {
+    preset:{loc:'attic', mat:'blown_cellulose', area:1000, r:60, removal:false},
+    title:'Ice dams? Treat the cause, not just the symptom.',
+    body:"Clearing an existing ice dam (steam removal) typically runs about $400–$2,400. But ice dams form because warm air leaks into the attic and melts roof snow. The lasting fix is air sealing the attic floor, insulating to R-49–R-60, and balancing ventilation — usually around $1,500–$5,000 depending on attic size and condition. The calculator below is set up for that attic upgrade. These are rough ballparks, not a quote."
+  },
+  blown_attic: {
+    preset:{loc:'attic', mat:'blown_cellulose', area:1000, r:49, removal:false},
+    title:'Blown-in attic insulation — the ballpark.',
+    body:"Blown-in attic insulation (cellulose or fiberglass) typically runs about $1.50–$3.50 per sq ft installed in Connecticut, so a ~1,000 sq ft attic often lands around $1,500–$3,500. Adding air sealing first is what makes it really perform. Adjust the area and material below for your home — it's a planning estimate, not a quote."
+  },
+  removal: {
+    preset:{loc:'attic', mat:'blown_cellulose', area:1000, r:49, removal:true},
+    title:'Removing old insulation.',
+    body:"Removing old, damaged, or contaminated insulation typically runs about $1–$2.50 per sq ft, so a ~1,000 sq ft attic is often roughly $1,000–$2,500. If there's mold, pests, or asbestos, that's handled separately. We've turned on 'Old insulation removal' below so you can see it folded into the estimate."
+  },
+  spray: {
+    preset:{loc:'wall', mat:'closed_cell', area:1000, r:15, removal:false},
+    title:'Spray foam insulation.',
+    body:"Spray foam runs higher than blown-in but seals air and adds R-value fast. Open-cell is roughly $1.50–$3.50/sq ft; closed-cell is roughly $2–$5/sq ft installed, varying with thickness and access. The calculator is set to closed-cell below — adjust for your project. Rough ballpark, not a quote."
+  }
+};
+function applyQuick(key){
+  const q = QUICK[key]; if(!q) return;
+  // ensure ft units
+  if(unit!=='ft'){ $('unitFt').click(); }
+  $('calcLoc').value = q.preset.loc;
+  $('calcMat').value = q.preset.mat;
+  $('calcArea').value = q.preset.area;
+  $('calcR').value = q.preset.r;
+  $('calcRemoval').checked = !!q.preset.removal;
+  if(q.preset.removal){ $('advBody').classList.add('open'); $('advToggle').setAttribute('aria-expanded','true'); }
+  calculate();
+  const card=$('answerCard');
+  $('acTitle').textContent=q.title; $('acBody').textContent=q.body;
+  card.classList.add('show');
+}
+document.querySelectorAll('[data-quick]').forEach(b=>{
+  b.addEventListener('click', ()=>{ navigate('calculator'); setTimeout(()=>{ applyQuick(b.dataset.quick); $('answerCard').scrollIntoView({behavior:'smooth',block:'nearest'}); }, 60); });
+});
+
+/* embed modal */
+$('embedBtn').addEventListener('click', ()=> $('embedModal').classList.add('open'));
+$('embedClose').addEventListener('click', ()=> $('embedModal').classList.remove('open'));
+$('embedModal').addEventListener('click', e=>{ if(e.target===$('embedModal')) $('embedModal').classList.remove('open'); });
+$('embedCopy').addEventListener('click', function(){
+  const txt=$('embedCode').textContent;
+  navigator.clipboard?.writeText(txt).then(()=>{ this.textContent='Copied!'; setTimeout(()=>this.textContent='Copy code',1500); }).catch(()=>{ this.textContent='Select & copy above'; });
+});
+
+/* =================================================================
+   CONTACT FORM
+   ================================================================= */
+document.getElementById('contactForm').addEventListener('submit', async function(e){
+  e.preventDefault();
+  const err=document.getElementById('contactErr');
+  const name=$('cf-name').value.trim();
+  const email=$('cf-email').value.trim();
+  const phone=$('cf-phone').value.trim();
+  const zip=$('cf-zip').value.trim();
+  if(!name){ err.textContent='Please enter your name.'; return; }
+  if(!isEmail(email)){ err.textContent='Please enter a valid email.'; return; }
+  if(!isPhone(phone)){ err.textContent='Please enter a valid phone number.'; return; }
+  if(zip && !isZip(zip)){ err.textContent='Please enter a valid 5-digit ZIP code.'; return; }
+  err.textContent='';
+
+  const payload={ source:'quote-request', name, email, phone, zip,
+    interest:$('cf-interest').value, message:$('cf-msg').value.trim() };
+  const btn=this.querySelector('button[type=submit]'); btn.textContent='Sending…'; btn.disabled=true;
+  await submitLead(payload);
+  document.getElementById('contactFormWrap').style.display='none';
+  document.getElementById('contactThanks').classList.add('show');
+});
+
+/* prefill contact interest when arriving from calculator's "Get this quoted" */
+document.getElementById('crQuote').addEventListener('click', ()=>{
+  const mat = MATERIALS[$('calcMat').value]?.label || '';
+  const loc = $('calcLoc').selectedOptions[0]?.textContent || '';
+  const msg = $('cf-msg');
+  if(msg && !msg.value) msg.value = 'I used the cost calculator for '+loc+' with '+mat+' (~'+$('crTotal').textContent+' estimated). I\u2019d like a real quote.';
+});
+</script>
+</body>
+</html>
